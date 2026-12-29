@@ -11,7 +11,12 @@
   right: 0;
   height: 3px;
   width: 0%;
-  background: linear-gradient(90deg, var(--purple), var(--blue), var(--section-accent));
+  background: linear-gradient(
+    90deg,
+    var(--purple),
+    var(--blue),
+    var(--section-accent)
+  );
   z-index: 100;
   transition: width 0.08s linear;
 }

@@ -25,7 +25,7 @@
   function findMatches(raw) {
     const q = normalize(raw);
     if (!q) return [];
-    return pages.filter((p) =>
+    return pages.filter(p =>
       normalize(`${p.title} ${p.category} ${p.desc} ${p.keywords}`).includes(q)
     );
   }
@@ -42,7 +42,7 @@
       ? matches
           .slice(0, 7)
           .map(
-            (p) => `<a class="search-result-item" href="${root}${p.url}">
+            p => `<a class="search-result-item" href="${root}${p.url}">
               <strong>${p.title}</strong><span>${p.category}</span><small>${p.desc}</small>
             </a>`
           )
@@ -53,15 +53,18 @@
 
   // تفعيل البحث المباشر أثناء الكتابة وإغلاق القائمة عند النقر خارجها
   if (input) {
-    input.addEventListener("input", () => showResults(findMatches(input.value), input.value));
-    document.addEventListener("click", (e) => {
-      if (!e.target.closest(".search-wrap") && box) box.classList.remove("open");
+    input.addEventListener("input", () =>
+      showResults(findMatches(input.value), input.value)
+    );
+    document.addEventListener("click", e => {
+      if (!e.target.closest(".search-wrap") && box)
+        box.classList.remove("open");
     });
   }
 
   // عند الضغط على زر البحث أو Enter: ينتقل مباشرة لأول نتيجة مطابقة
   if (form && input) {
-    form.addEventListener("submit", (e) => {
+    form.addEventListener("submit", e => {
       e.preventDefault(); // منع إعادة تحميل الصفحة
       const matches = findMatches(input.value);
       if (!input.value.trim()) {

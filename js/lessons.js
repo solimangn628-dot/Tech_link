@@ -3,7 +3,7 @@
    يحتوي على: زر نسخ الأكواد، شريط تقدم القراءة، وزر العودة لأعلى الصفحة.
    */
 // 1. إضافة زر «نسخ» تلقائياً فوق كل مربع كود داخل المقال
-document.querySelectorAll(".lesson-article pre").forEach((pre) => {
+document.querySelectorAll(".lesson-article pre").forEach(pre => {
   const wrap = document.createElement("div");
   wrap.className = "code-wrap";
   pre.parentNode.insertBefore(wrap, pre);
