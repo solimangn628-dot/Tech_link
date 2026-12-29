@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="تعلم JavaScript من الصفر: الوسوم، الكلمات المفتاحية، المتغيرات، الدوال، الأحداث، وDOM مع أمثلة تطبيقية وتفاعلية."
+    />
+    <title>تعلم JavaScript | TECH LINK</title>
+    <!-- ربط ملفات التنسيق المعيارية (وراثة من base ثم lessons ثم قسم البرمجة ثم responsive) -->
+    <link rel="stylesheet" href="../../css/base.css" />
+    <link rel="stylesheet" href="../../css/lessons.css" />
+    <link rel="stylesheet" href="../../css/sections/programming.css" />
+    <link rel="stylesheet" href="../../css/responsive.css" />
+  </head>
+  <body data-root="../../">
+    <div class="reading-progress" aria-hidden="true"></div>
+
+    <!-- الشريط العلوي -->
+    <div class="top-strip">
+      <div class="top-badges">
+        <a class="top-badge-link" href="../cybersecurity.html">الأمن السيبراني</a>
+        <a class="top-badge-link" href="../networks.html">الشبكات</a>
+        <a class="top-badge-link" href="../programming.html">البرمجة</a>
+      </div>
+      <div class="top-links">
+        <span>Technology</span><b>•</b><span>Cybersecurity</span><b>•</b><span>Education</span>
+      </div>
+      <div class="top-note">معًا نحو عالم تقني أكثر أمانًا <span>♢</span></div>
+    </div>
+
+    <!-- الهيدر الموحد -->
+    <header class="main-header">
+      <a class="brand" href="../../index.html">
+        <img src="../../images/log.png" alt="شعار TECH LINK" />
+        <span><strong>TECH <em>LINK</em></strong><small>Your Gateway to the Technology World</small></span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="فتح القائمة" aria-expanded="false">☰</button>
+      <nav id="mainNav" aria-label="التنقل الرئيسي">
+        <a href="../../index.html">الرئيسية</a>
+        <a href="../news.html">الأخبار التقنية</a>
+        <a href="../cybersecurity.html">الأمن السيبراني</a>
+        <a href="../networks.html">الشبكات</a>
+        <a class="active" href="../programming.html">البرمجة</a>
+        <a href="../ai.html">الذكاء الاصطناعي</a>
+        <a href="../about.html">من نحن</a>
+      </nav>
+      <div class="search-wrap">
+        <form class="site-search" id="searchForm" role="search">
+          <input id="siteSearch" type="search" placeholder="ابحث عن درس أو موضوع..." aria-label="ابحث في الموقع" autocomplete="off" />
+          <button type="submit" aria-label="بحث">⌕</button>
+        </form>
+        <div class="search-results" id="searchResults" role="listbox"></div>
+      </div>
+    </header>
+
+    <!-- رأس صفحة الدرس -->
+    <section class="page-hero">
+      <div class="page-hero-inner">
+        <div class="breadcrumbs">
+          <a href="../../index.html">الرئيسية</a><span>/</span>
+          <a href="../programming.html">البرمجة</a><span>/</span>
+          <span>JavaScript</span>
+        </div>
+        <h1>تعلم لغة JavaScript</h1>
+        <p class="subtitle">لغة التفاعل والحركة والبرمجة داخل صفحات الويب</p>
+        <p class="lead">
+          دليل تطبيقي يشرح كيف تُربط JavaScript بصفحة HTML، وأهم الكلمات المفتاحية
+          والوسوم والدوال والأحداث، مع شرح كل وسم ومثال تفاعلي حي يمكنك تجربته أمام الدكتور.
+        </p>
+        <div class="lesson-meta">
+          <span class="meta-pill">المستوى: مبتدئ → متوسط</span>
+          <span class="meta-pill">القسم: البرمجة</span>
+          <span class="meta-pill">وقت القراءة: 9 دقائق</span>
+        </div>
+      </div>
+    </section>
+
+    <main class="lesson-layout">
+      <!-- الفهرس الجانبي -->
+      <aside class="lesson-sidebar">
+        <h3>محتويات الدرس</h3>
+        <ul class="toc-list">
+          <li><a href="#intro">1. ما هي JavaScript؟</a></li>
+          <li><a href="#script-tag">2. وسم &lt;script&gt; وطرق الربط</a></li>
+          <li><a href="#keywords">3. جدول الكلمات المفتاحية وشرحها</a></li>
+          <li><a href="#dom">4. جدول أوامر DOM والأحداث</a></li>
+          <li><a href="#operators">5. المعاملات وأنواع البيانات</a></li>
+          <li><a href="#example">6. مثال عملي متكامل</a></li>
+          <li><a href="#live-demo">7. تجربة تفاعلية مباشرة</a></li>
+          <li><a href="#in-project">8. كيف طُبقت في مشروع TECH LINK؟</a></li>
+          <li><a href="#quiz">9. أسئلة للمراجعة</a></li>
+        </ul>
+      </aside>
+
+      <article class="lesson-article">
+        <h2 id="intro">1. ما هي لغة JavaScript؟</h2>
+        <p>
+          <strong>JavaScript (JS)</strong> هي لغة البرمجة التي تحوّل صفحات الويب
+          الثابتة (المبنية بـ HTML والمنسّقة بـ CSS) إلى صفحات
+          <strong>تفاعلية وديناميكية</strong> تستجيب لنقرات المستخدم، تتحقق من
+          النماذج، تنفّذ البحث الفوري، وتعرض الرسائل والإشعارات دون إعادة تحميل
+          الصفحة.
+        </p>
+        <div class="callout tip">
+          <strong>مقارنة سريعة:</strong>
+          <p>
+            <strong>HTML</strong> تبني الهيكل، <strong>CSS</strong> تضيف الجمال
+            والتنسيق، و<strong>JavaScript</strong> تضيف العقل والتفاعل.
+          </p>
+        </div>
+
+        <h2 id="script-tag">2. وسم &lt;script&gt; وطرق ربط JavaScript بصفحة HTML</h2>
+        <p>
+          يُستخدم وسم <code>&lt;script&gt;</code> لتضمين أو ربط كود JavaScript
+          داخل ملف HTML، وغالباً يُوضع في نهاية وسم <code>&lt;body&gt;</code> حتى
+          يتم تحميل عناصر الصفحة قبل تنفيذ الكود:
+        </p>
+        <pre dir="ltr"><code>&lt;!-- 1. كتابة كود داخلي (Internal JS) --&gt;
+&lt;script&gt;
+  console.log("مرحباً من داخل صفحة HTML!");
+&lt;/script&gt;
+
+&lt;!-- 2. ربط ملف خارجي (External JS) - الطريقة الأفضل --&gt;
+&lt;script src="js/main.js"&gt;&lt;/script&gt;</code></pre>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr><th>الوسم / الخاصية</th><th>الشرح والوظيفة</th></tr>
+            </thead>
+            <tbody>
+              <tr><td><code>&lt;script&gt;...&lt;/script&gt;</code></td><td>وسم تعريف أو ربط كود JavaScript داخل صفحة HTML.</td></tr>
+              <tr><td><code>src="js/nav.js"</code></td><td>خاصية تحديد مسار ملف الجافاسكربت الخارجي.</td></tr>
+              <tr><td><code>defer</code></td><td>يؤخر تشغيل الملف الخارجي حتى يكتمل تحميل هيكل HTML.</td></tr>
+              <tr><td><code>&lt;noscript&gt;...&lt;/noscript&gt;</code></td><td>رسالة تظهر للمستخدم إذا كان JavaScript معطلاً في متصفحه.</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2 id="keywords">3. جدول أهم الكلمات المفتاحية (Keywords) وشرح كل منها</h2>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr><th>الكلمة / الأمر</th><th>الوظيفة والشرح</th><th>مثال سريع</th></tr>
+            </thead>
+            <tbody>
+              <tr><td><code>let</code></td><td>تعريف متغير يمكن تغيير قيمته لاحقاً.</td><td><code>let score = 10;</code></td></tr>
+              <tr><td><code>const</code></td><td>تعريف ثابت لا يمكن إعادة إسناد قيمة أخرى له.</td><td><code>const site = "TECH LINK";</code></td></tr>
+              <tr><td><code>function</code></td><td>تعريف دالة (مجموعة أوامر قابلة لإعادة الاستخدام).</td><td><code>function greet() { ... }</code></td></tr>
+              <tr><td><code>return</code></td><td>إرجاع نتيجة من داخل الدالة إلى المكان الذي استدعاها.</td><td><code>return a + b;</code></td></tr>
+              <tr><td><code>if / else if / else</code></td><td>اتخاذ القرارات وتنفيذ كود معين حسب تحقق الشرط.</td><td><code>if (age &gt;= 18) { ... }</code></td></tr>
+              <tr><td><code>for / while</code></td><td>الحلقات التكرارية لتنفيذ أمر عدة مرات.</td><td><code>for (let i=0; i&lt;5; i++)</code></td></tr>
+              <tr><td><code>console.log()</code></td><td>طباعة رسالة أو قيمة في وحدة تحكم المتصفح (Console) للاختبار.</td><td><code>console.log("تم");</code></td></tr>
+              <tr><td><code>alert()</code></td><td>عرض نافذة تنبيه منبثقة للمستخدم.</td><td><code>alert("مرحباً بك!");</code></td></tr>
+              <tr><td><code>try / catch</code></td><td>التعامل مع الأخطاء بأمان دون تعطل بقية البرنامج.</td><td><code>try { ... } catch(e) { ... }</code></td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2 id="dom">4. جدول أوامر DOM والأحداث (Events)</h2>
+        <p>
+          <strong>DOM (Document Object Model)</strong> هو تمثيل عناصر HTML ككائنات
+          يستطيع JavaScript قراءتها وتعديلها وإخفاءها أو إظهارها:
+        </p>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr><th>الأمر / الحدث</th><th>الشرح والوظيفة</th></tr>
+            </thead>
+            <tbody>
+              <tr><td><code>document.querySelector()</code></td><td>اختيار أول عنصر يطابق محدد CSS (مثل <code>#id</code> أو <code>.class</code>).</td></tr>
+              <tr><td><code>document.querySelectorAll()</code></td><td>اختيار جميع العناصر المطابقة في قائمة.</td></tr>
+              <tr><td><code>element.textContent</code></td><td>قراءة أو تغيير النص الموجود داخل العنصر بأمان.</td></tr>
+              <tr><td><code>element.classList.toggle()</code></td><td>إضافة أو إزالة class (مثل فتح وإغلاق قائمة الجوال).</td></tr>
+              <tr><td><code>addEventListener("click", ...)</code></td><td>مراقبة حدث معين (نقر، كتابة، إرسال) وتنفيذ دالة عند حدوثه.</td></tr>
+              <tr><td><code>event.preventDefault()</code></td><td>منع السلوك الافتراضي (مثل منع إعادة تحميل الصفحة عند إرسال نموذج البحث).</td></tr>
+              <tr><td><code>setTimeout()</code></td><td>تنفيذ أمر بعد مدة زمنية محددة بالمللي ثانية.</td></tr>
+              <tr><td><code>sessionStorage.setItem()</code></td><td>حفظ قيمة مؤقتة في المتصفح طوال مدة الجلسة الحالية.</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2 id="operators">5. المعاملات وأنواع البيانات الأساسية</h2>
+        <div class="info-grid">
+          <div class="info-card"><h4>النصوص (String)</h4><p>قيمة نصية بين علامات تنصيص مثل <code>"TECH LINK"</code>.</p></div>
+          <div class="info-card"><h4>الأرقام (Number)</h4><p>أعداد صحيحة أو عشرية مثل <code>2026</code> أو <code>9.5</code>.</p></div>
+          <div class="info-card"><h4>المنطقي (Boolean)</h4><p>قيمة من اثنتين فقط: <code>true</code> (صحيح) أو <code>false</code> (خطأ).</p></div>
+          <div class="info-card"><h4>المصفوفات والكائنات</h4><p><code>[]</code> لتخزين قوائم، و<code>{}</code> لتخزين بيانات بخصائص وقيم.</p></div>
+        </div>
+        <ul>
+          <li><strong>المقارنة الدقيقة:</strong> استخدم <code>===</code> (تساوي القيمة والنوع) و<code>!==</code> (لا تساوي).</li>
+          <li><strong>المنطقية:</strong> <code>&amp;&amp;</code> (و)، <code>||</code> (أو)، <code>!</code> (نفي).</li>
+        </ul>
+
+        <h2 id="example">6. مثال عملي متكامل</h2>
+        <pre dir="ltr"><code>// 1. اختيار الزر ومكان عرض الرسالة من الصفحة
+const demoBtn = document.querySelector("#demoBtn");
+const output = document.querySelector("#demoOutput");
+
+// 2. عدّاد لعدد النقرات
+let count = 0;
+
+// 3. عند النقر على الزر يتغير النص والعداد
+demoBtn.addEventListener("click", () => {
+  count++;
+  output.textContent = "تم تنفيذ JavaScript بنجاح! عدد النقرات: " + count;
+});</code></pre>
+
+        <h2 id="live-demo">7. جرّب JavaScript الآن مباشرة أمام الدكتور</h2>
+        <div class="js-demo-box">
+          <p>اضغط على الزر لتشغيل المثال العملي أعلاه مباشرة داخل هذه الصفحة:</p>
+          <button type="button" class="button primary" id="jsDemoBtn">جرّب التفاعل الآن ▶</button>
+          <div class="js-demo-output" id="jsDemoOutput">في انتظار النقرة...</div>
+        </div>
+
+        <h2 id="in-project">8. أين طُبقت JavaScript فعلياً في مشروع TECH LINK؟</h2>
+        <p>يمكنك أن تشرح للدكتور أنك طبقت كل هذه المفاهيم عملياً في 4 ملفات صغيرة ومرتبة داخل مجلد <code>js/</code>:</p>
+        <ul>
+          <li><strong><code>js/nav.js</code> (47 سطراً):</strong> قائمة الجوال باستخدام <code>querySelector</code> و<code>classList.toggle</code>، شاشة البداية باستخدام <code>sessionStorage</code>، والإشعار المنبثق <code>showToast()</code>.</li>
+          <li><strong><code>js/search-data.js</code> (29 سطراً):</strong> مصفوفة الكائنات <code>TECH_LINK_PAGES</code> التي تحتوي على بيانات كل صفحات الموقع.</li>
+          <li><strong><code>js/search.js</code> (77 سطراً):</strong> البحث الفوري الشامل باستخدام <code>filter()</code> و<code>includes()</code>.</li>
+          <li><strong><code>js/lessons.js</code> (50 سطراً):</strong> زر نسخ الكود، شريط تقدم القراءة، وزر العودة للأعلى.</li>
+        </ul>
+
+        <h2 id="quiz">9. أسئلة للمراجعة</h2>
+        <ol class="quiz-list">
+          <li>ما الفرق بين <code>let</code> و<code>const</code>؟</li>
+          <li>لماذا نفضّل وضع وسم <code>&lt;script&gt;</code> في نهاية الصفحة أو استخدام <code>defer</code>؟</li>
+          <li>ما وظيفة الدالة <code>addEventListener()</code>؟</li>
+          <li>ما الفرق بين <code>==</code> و<code>===</code> في JavaScript؟</li>
+        </ol>
+
+        <div class="read-more-box">
+          <h3>روابط للمزيد والتوسع</h3>
+          <div class="read-more-links">
+            <a href="https://developer.mozilla.org/ar/docs/Web/JavaScript" target="_blank" rel="noopener">دليل JavaScript — MDN بالعربية ↗</a>
+            <a href="https://ar.wikipedia.org/wiki/جافا_سكريبت" target="_blank" rel="noopener">JavaScript — ويكيبيديا ↗</a>
+            <a href="https://www.w3schools.com/js/" target="_blank" rel="noopener">JavaScript — W3Schools ↗</a>
+          </div>
+        </div>
+
+        <div class="lesson-nav">
+          <a href="html-css.html">← السابق: HTML و CSS</a>
+          <a href="java.html">التالي: لغة Java →</a>
+        </div>
+      </article>
+    </main>
+
+    <footer>
+      <div class="footer-brand">
+        <img src="../../images/log.png" alt="TECH LINK" />
+        <strong>TECH <em>LINK</em></strong>
+        <small>معرفة تقنية ... لمستقبل أفضل</small>
+      </div>
+      <div class="footer-links">
+        <a href="../about.html">من نحن</a>
+        <a href="../privacy.html">سياسة الخصوصية</a>
+        <a href="../terms.html">شروط الاستخدام</a>
+        <a href="../../index.html#categories">خريطة الموقع</a>
+      </div>
+      <div class="copyright">© 2026 TECH LINK - جميع الحقوق محفوظة</div>
+    </footer>
+
+    <button class="scroll-top-btn" id="scrollTopBtn" aria-label="العودة للأعلى">↑</button>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script src="../../js/nav.js"></script>
+    <script src="../../js/search-data.js"></script>
+    <script src="../../js/search.js"></script>
+    <script src="../../js/lessons.js"></script>
+    <script src="../../js/demo.js"></script>
+  </body>
+</html>

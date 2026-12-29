@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>أساسيات الشبكات | TECH LINK</title>
+    <link rel="stylesheet" href="../../css/base.css" />
+    <link rel="stylesheet" href="../../css/lessons.css" />
+    <link rel="stylesheet" href="../../css/sections/networks.css" />
+    <link rel="stylesheet" href="../../css/responsive.css" />
+  </head>
+  <body data-root="../../">
+    <div class="reading-progress" aria-hidden="true"></div>
+
+    <div class="top-strip">
+      <div class="top-badges">
+        <a class="top-badge-link" href="../cybersecurity.html">الأمن السيبراني</a>
+        <a class="top-badge-link" href="../networks.html">الشبكات</a>
+        <a class="top-badge-link" href="../programming.html">البرمجة</a>
+      </div>
+      <div class="top-links">
+        <span>Technology</span><b>•</b><span>Cybersecurity</span><b>•</b><span>Education</span>
+      </div>
+      <div class="top-note">معًا نحو عالم تقني أكثر أمانًا <span>♢</span></div>
+    </div>
+
+    <header class="main-header">
+      <a class="brand" href="../../index.html">
+        <img src="../../images/log.png" alt="شعار TECH LINK" />
+        <span><strong>TECH <em>LINK</em></strong><small>Your Gateway to the Technology World</small></span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="فتح القائمة" aria-expanded="false">☰</button>
+      <nav id="mainNav" aria-label="التنقل الرئيسي">
+        <a href="../../index.html">الرئيسية</a>
+        <a href="../news.html">الأخبار التقنية</a>
+        <a href="../cybersecurity.html">الأمن السيبراني</a>
+        <a class="active" href="../networks.html">الشبكات</a>
+        <a href="../programming.html">البرمجة</a>
+        <a href="../ai.html">الذكاء الاصطناعي</a>
+        <a href="../about.html">من نحن</a>
+      </nav>
+      <div class="search-wrap">
+        <form class="site-search" id="searchForm" role="search">
+          <input id="siteSearch" type="search" placeholder="ابحث عن درس أو موضوع..." aria-label="ابحث في الموقع" autocomplete="off" />
+          <button type="submit" aria-label="بحث">⌕</button>
+        </form>
+        <div class="search-results" id="searchResults" role="listbox"></div>
+      </div>
+    </header>
+
+    <section class="page-hero">
+      <div class="page-hero-inner">
+        <div class="breadcrumbs">
+          <a href="../../index.html">الرئيسية</a><span>/</span>
+          <a href="../networks.html">الشبكات</a><span>/</span>
+          <span>أساسيات الشبكات</span>
+        </div>
+        <h1>أساسيات شبكات الحاسوب</h1>
+        <p class="subtitle">تعلم كيف تتصل الأجهزة وتتبادل المعلومات</p>
+        <p class="lead">
+          دليل تعليمي شامل لفهم الشبكات، مكوناتها، أنواعها، أشكال ربطها
+          (Topologies)، وأشهر بروتوكولاتها.
+        </p>
+        <div class="lesson-meta">
+          <span class="meta-pill">المستوى: مبتدئ</span>
+          <span class="meta-pill">وقت القراءة: 9 دقائق</span>
+        </div>
+      </div>
+    </section>
+
+    <main class="lesson-layout">
+      <aside class="lesson-sidebar">
+        <h3>محتويات الدرس</h3>
+        <ul class="toc-list">
+          <li><a href="#intro">1. مقدمة ومفهوم الشبكة</a></li>
+          <li><a href="#importance">2. أهمية الشبكات</a></li>
+          <li><a href="#components">3. مكونات شبكة الحاسوب</a></li>
+          <li><a href="#types">4. أنواع الشبكات</a></li>
+          <li><a href="#wired">5. السلكية واللاسلكية</a></li>
+          <li><a href="#topologies">6. طوبولوجيا الشبكات</a></li>
+          <li><a href="#protocols">7. بروتوكولات الشبكات</a></li>
+          <li><a href="#internet">8. الإنترنت والإنترانت</a></li>
+          <li><a href="#glossary">9. مصطلحات مهمة</a></li>
+        </ul>
+      </aside>
+
+      <article class="lesson-article">
+        <img class="lesson-hero-img" src="../../images/tech_link_networks.jpg" alt="أساسيات الشبكات" />
+
+        <h2 id="intro">1. مقدمة وما هي شبكة الحاسوب؟</h2>
+        <p>
+          <strong>شبكة الحاسوب (Computer Network)</strong> هي مجموعة من أجهزة
+          الحاسوب والأجهزة الإلكترونية المتصلة ببعضها البعض بهدف تبادل البيانات
+          والمعلومات ومشاركة الموارد والخدمات، سواء كانت جهازين فقط أو آلاف
+          الأجهزة عبر الكابلات أو الاتصالات اللاسلكية.
+        </p>
+        <div class="callout tip">
+          <strong>مثال يومي:</strong>
+          <p>
+            عندما يتصل هاتفك بشبكة Wi-Fi في المنزل، يصبح جزءاً من شبكة محلية
+            يمكنها الاتصال بالإنترنت والتواصل مع الأجهزة الأخرى داخل المنزل.
+          </p>
+        </div>
+
+        <h2 id="importance">2. أهمية شبكات الحاسوب</h2>
+        <ul>
+          <li><strong>مشاركة الملفات:</strong> إرسال الصور والمستندات والبيانات بين الأجهزة.</li>
+          <li><strong>مشاركة الموارد:</strong> استخدام عدة أجهزة لطابعة أو وحدة تخزين واحدة.</li>
+          <li><strong>التواصل:</strong> الرسائل والمكالمات والاجتماعات المرئية.</li>
+          <li><strong>الوصول إلى الإنترنت والخدمات السحابية.</strong></li>
+          <li><strong>توفير الوقت والتكاليف</strong> وإدارة البيانات بشكل مركزي.</li>
+        </ul>
+
+        <h2 id="components">3. مكونات شبكة الحاسوب</h2>
+        <div class="info-grid">
+          <div class="info-card"><h4>الأجهزة (Computers)</h4><p>الحواسيب المكتبية والمحمولة والهواتف التي ترسل وتستقبل البيانات.</p></div>
+          <div class="info-card"><h4>الخادم والعميل (Server / Client)</h4><p>الخادم يقدم الخدمات والملفات، والعميل يطلبها ويستفيد منها.</p></div>
+          <div class="info-card"><h4>المبدل (Switch)</h4><p>يربط عدة أجهزة داخل الشبكة المحلية ويوجه البيانات للجهاز المقصود.</p></div>
+          <div class="info-card"><h4>الموجه (Router)</h4><p>يربط شبكات مختلفة ويوجه حزم البيانات بينها (مثل ربط المنزل بالإنترنت).</p></div>
+          <div class="info-card"><h4>نقطة الوصول (Access Point)</h4><p>توفر اتصالاً لاسلكياً (Wi-Fi) للأجهزة المحمولة.</p></div>
+          <div class="info-card"><h4>بطاقة الشبكة ووسائط الاتصال</h4><p>NIC لربط الجهاز، وكابلات Ethernet أو الألياف الضوئية أو الموجات اللاسلكية.</p></div>
+        </div>
+
+        <h2 id="types">4. أنواع الشبكات حسب المساحة الجغرافية</h2>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr><th>الاختصار</th><th>الاسم</th><th>النطاق</th><th>مثال</th></tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>PAN</strong></td><td>الشبكة الشخصية</td><td>أمتار قليلة</td><td>الهاتف والساعة والسماعة اللاسلكية</td></tr>
+              <tr><td><strong>LAN</strong></td><td>الشبكة المحلية</td><td>منزل أو مبنى</td><td>مختبر جامعة أو مكتب شركة</td></tr>
+              <tr><td><strong>MAN</strong></td><td>شبكة المدن</td><td>مدينة واحدة</td><td>ربط عدة فروع جامعة داخل المدينة</td></tr>
+              <tr><td><strong>WAN</strong></td><td>الشبكة الواسعة</td><td>مدن ودول وقارات</td><td>شبكة الإنترنت العالمية</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2 id="wired">5. الشبكات السلكية واللاسلكية</h2>
+        <ul>
+          <li><strong>الشبكات السلكية (Wired):</strong> تستخدم كابلات Ethernet والألياف الضوئية وتتميز بالاستقرار والسرعة العالية.</li>
+          <li><strong>الشبكات اللاسلكية (Wireless):</strong> تعتمد على الموجات اللاسلكية مثل Wi-Fi وBluetooth وتتميز بسهولة الحركة.</li>
+        </ul>
+
+        <h2 id="topologies">6. أشكال ربط الشبكات (Network Topologies)</h2>
+        <div class="info-grid">
+          <div class="info-card"><h4>الخطي (Bus)</h4><p>تتصل الأجهزة بكابل رئيسي واحد؛ بسيط لكن تعطل الكابل الرئيسي يؤثر على الشبكة.</p></div>
+          <div class="info-card"><h4>النجمي (Star)</h4><p>الأكثر استخداماً؛ تتصل جميع الأجهزة بجهاز مركزي مثل Switch.</p></div>
+          <div class="info-card"><h4>الحلقي (Ring)</h4><p>ترتبط الأجهزة في مسار دائري متتابع.</p></div>
+          <div class="info-card"><h4>الشبكي (Mesh)</h4><p>مسارات متعددة بين الأجهزة لاعتمادية عالية جداً.</p></div>
+          <div class="info-card"><h4>الشجري (Tree)</h4><p>هيكل هرمي يجمع عدة شبكات في مستويات متفرعة.</p></div>
+        </div>
+
+        <h2 id="protocols">7. أشهر بروتوكولات الشبكات</h2>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr><th>البروتوكول</th><th>الوظيفة الأساسية</th></tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>TCP</strong></td><td>نقل البيانات بموثوقية وضمان وصولها بالترتيب الصحيح.</td></tr>
+              <tr><td><strong>IP</strong></td><td>عنونة الأجهزة وتوجيه حزم البيانات بين الشبكات.</td></tr>
+              <tr><td><strong>HTTP / HTTPS</strong></td><td>نقل صفحات الويب؛ وHTTPS هو الإصدار المشفر والآمن.</td></tr>
+              <tr><td><strong>DNS</strong></td><td>تحويل أسماء النطاقات (مثل example.com) إلى عناوين IP.</td></tr>
+              <tr><td><strong>DHCP</strong></td><td>توزيع عناوين IP وإعدادات الشبكة تلقائياً على الأجهزة.</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2 id="internet">8. الفرق بين الإنترنت والإنترانت</h2>
+        <p>
+          <strong>الإنترنت (Internet)</strong> شبكة عالمية عامة تربط ملايين
+          الشبكات حول العالم، بينما <strong>الإنترانت (Intranet)</strong> شبكة
+          خاصة داخل مؤسسة أو جامعة مخصصة للمستخدمين المصرح لهم فقط.
+        </p>
+
+        <h2 id="glossary">9. مصطلحات مهمة</h2>
+        <div class="glossary-grid">
+          <div class="glossary-item"><strong>Computer Network</strong>: شبكة الحاسوب</div>
+          <div class="glossary-item"><strong>Server / Client</strong>: الخادم / العميل</div>
+          <div class="glossary-item"><strong>Switch</strong>: المبدل</div>
+          <div class="glossary-item"><strong>Router</strong>: الموجّه</div>
+          <div class="glossary-item"><strong>Topology</strong>: طوبولوجيا الشبكة</div>
+          <div class="glossary-item"><strong>Protocol</strong>: بروتوكول الاتصال</div>
+        </div>
+
+        <div class="read-more-box">
+          <h3>روابط للمزيد والتوسع</h3>
+          <div class="read-more-links">
+            <a href="https://ar.wikipedia.org/wiki/شبكة_حاسوب" target="_blank" rel="noopener">شبكات الحاسوب — ويكيبيديا ↗</a>
+            <a href="https://www.cloudflare.com/learning/network-layer/what-is-a-computer-network/" target="_blank" rel="noopener">دليل Cloudflare للشبكات ↗</a>
+          </div>
+        </div>
+
+        <div class="lesson-nav">
+          <a href="../networks.html">← العودة لقسم الشبكات</a>
+          <a href="ip-addresses.html">التالي: عناوين IP →</a>
+        </div>
+      </article>
+    </main>
+
+    <footer>
+      <div class="footer-brand">
+        <img src="../../images/log.png" alt="TECH LINK" />
+        <strong>TECH <em>LINK</em></strong>
+        <small>معرفة تقنية ... لمستقبل أفضل</small>
+      </div>
+      <div class="footer-links">
+        <a href="../about.html">من نحن</a>
+        <a href="../privacy.html">سياسة الخصوصية</a>
+        <a href="../terms.html">شروط الاستخدام</a>
+        <a href="../../index.html#categories">خريطة الموقع</a>
+      </div>
+      <div class="copyright">© 2026 TECH LINK - جميع الحقوق محفوظة</div>
+    </footer>
+
+    <button class="scroll-top-btn" id="scrollTopBtn" aria-label="العودة للأعلى">↑</button>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script src="../../js/nav.js"></script>
+    <script src="../../js/search-data.js"></script>
+    <script src="../../js/search.js"></script>
+    <script src="../../js/lessons.js"></script>
+  </body>
+</html>

@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>تعلم C++ | TECH LINK</title>
+    <link rel="stylesheet" href="../../css/base.css" />
+    <link rel="stylesheet" href="../../css/lessons.css" />
+    <link rel="stylesheet" href="../../css/sections/programming.css" />
+    <link rel="stylesheet" href="../../css/responsive.css" />
+  </head>
+  <body data-root="../../">
+    <div class="reading-progress" aria-hidden="true"></div>
+
+    <div class="top-strip">
+      <div class="top-badges">
+        <a class="top-badge-link" href="../cybersecurity.html">الأمن السيبراني</a>
+        <a class="top-badge-link" href="../networks.html">الشبكات</a>
+        <a class="top-badge-link" href="../programming.html">البرمجة</a>
+      </div>
+      <div class="top-links">
+        <span>Technology</span><b>•</b><span>Cybersecurity</span><b>•</b><span>Education</span>
+      </div>
+      <div class="top-note">معًا نحو عالم تقني أكثر أمانًا <span>♢</span></div>
+    </div>
+
+    <header class="main-header">
+      <a class="brand" href="../../index.html">
+        <img src="../../images/log.png" alt="شعار TECH LINK" />
+        <span><strong>TECH <em>LINK</em></strong><small>Your Gateway to the Technology World</small></span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="فتح القائمة" aria-expanded="false">☰</button>
+      <nav id="mainNav" aria-label="التنقل الرئيسي">
+        <a href="../../index.html">الرئيسية</a>
+        <a href="../news.html">الأخبار التقنية</a>
+        <a href="../cybersecurity.html">الأمن السيبراني</a>
+        <a href="../networks.html">الشبكات</a>
+        <a class="active" href="../programming.html">البرمجة</a>
+        <a href="../ai.html">الذكاء الاصطناعي</a>
+        <a href="../about.html">من نحن</a>
+      </nav>
+      <div class="search-wrap">
+        <form class="site-search" id="searchForm" role="search">
+          <input id="siteSearch" type="search" placeholder="ابحث عن درس أو موضوع..." aria-label="ابحث في الموقع" autocomplete="off" />
+          <button type="submit" aria-label="بحث">⌕</button>
+        </form>
+        <div class="search-results" id="searchResults" role="listbox"></div>
+      </div>
+    </header>
+
+    <section class="page-hero">
+      <div class="page-hero-inner">
+        <div class="breadcrumbs">
+          <a href="../../index.html">الرئيسية</a><span>/</span>
+          <a href="../programming.html">البرمجة</a><span>/</span>
+          <span>C++</span>
+        </div>
+        <h1>تعلم لغة C++</h1>
+        <p class="subtitle">سرعة الأداء والتحكم العميق في موارد الحاسوب</p>
+        <p class="lead">
+          تعرف على أساسيات C++، الإدخال والإخراج، المتغيرات، الدوال، وأسباب
+          اعتمادها في الألعاب والأنظمة وحل المشكلات البرمجية.
+        </p>
+        <div class="lesson-meta">
+          <span class="meta-pill">المستوى: مبتدئ → متوسط</span>
+          <span class="meta-pill">وقت القراءة: 7 دقائق</span>
+        </div>
+      </div>
+    </section>
+
+    <main class="lesson-layout">
+      <aside class="lesson-sidebar">
+        <h3>محتويات الدرس</h3>
+        <ul class="toc-list">
+          <li><a href="#intro">1. ما هي C++؟</a></li>
+          <li><a href="#hello">2. أول برنامج C++</a></li>
+          <li><a href="#io">3. الإدخال والمتغيرات</a></li>
+          <li><a href="#functions">4. الدوال والحلقات</a></li>
+          <li><a href="#compare">5. مقارنة سريعة: C++ أم Java؟</a></li>
+          <li><a href="#quiz">6. أسئلة للمراجعة</a></li>
+        </ul>
+      </aside>
+
+      <article class="lesson-article">
+        <h2 id="intro">1. ما هي لغة C++؟</h2>
+        <p>
+          <strong>C++</strong> هي لغة برمجة عالية الأداء طُوّرت امتداداً للغة C.
+          تُستخدم في بناء محركات الألعاب (مثل Unreal Engine)، المتصفحات، أنظمة
+          التشغيل، التطبيقات الهندسية، ومسابقات الخوارزميات وحل المشكلات.
+        </p>
+
+        <h2 id="hello">2. أول برنامج بلغة C++</h2>
+        <pre dir="ltr"><code>#include &lt;iostream&gt;
+using namespace std;
+
+int main() {
+    cout &lt;&lt; "Hello World!" &lt;&lt; endl;
+    return 0;
+}</code></pre>
+        <ul>
+          <li><code>#include &lt;iostream&gt;</code>: استيراد مكتبة الإدخال والإخراج.</li>
+          <li><code>main()</code>: الدالة الرئيسية التي يبدأ منها التنفيذ.</li>
+          <li><code>cout</code>: لطباعة النصوص على الشاشة.</li>
+          <li><code>return 0;</code>: إشارة إلى انتهاء البرنامج بنجاح.</li>
+        </ul>
+
+        <h2 id="io">3. المتغيرات والإدخال من المستخدم</h2>
+        <pre dir="ltr"><code>#include &lt;iostream&gt;
+#include &lt;string&gt;
+using namespace std;
+
+int main() {
+    string name;
+    int age;
+
+    cout &lt;&lt; "اكتب اسمك: ";
+    cin &gt;&gt; name;
+    cout &lt;&lt; "اكتب عمرك: ";
+    cin &gt;&gt; age;
+
+    cout &lt;&lt; "مرحباً " &lt;&lt; name &lt;&lt; "، عمرك " &lt;&lt; age &lt;&lt; " سنة." &lt;&lt; endl;
+    return 0;
+}</code></pre>
+
+        <h2 id="functions">4. الدوال (Functions) والحلقات</h2>
+        <pre dir="ltr"><code>int add(int a, int b) {
+    return a + b;
+}
+
+int main() {
+    cout &lt;&lt; "المجموع: " &lt;&lt; add(7, 5) &lt;&lt; endl;
+
+    for (int i = 1; i &lt;= 3; i++) {
+        cout &lt;&lt; "خطوة رقم " &lt;&lt; i &lt;&lt; endl;
+    }
+    return 0;
+}</code></pre>
+
+        <h2 id="compare">5. مقارنة سريعة: C++ أم Java؟</h2>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr><th>وجه المقارنة</th><th>C++</th><th>Java</th></tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>إدارة الذاكرة</strong></td><td>يدوية (مع أدوات حديثة مثل smart pointers)</td><td>تلقائية (Garbage Collector)</td></tr>
+              <tr><td><strong>السرعة</strong></td><td>عالية جداً (تُترجم مباشرة للغة الآلة)</td><td>سريعة (تعمل عبر JVM)</td></tr>
+              <tr><td><strong>أبرز المجالات</strong></td><td>الألعاب، الأنظمة، الخوارزميات</td><td>Android، أنظمة الشركات، خوادم الويب</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2 id="quiz">6. أسئلة للمراجعة</h2>
+        <ol class="quiz-list">
+          <li>ما وظيفة <code>cin</code> و<code>cout</code> في لغة C++؟</li>
+          <li>لماذا نستخدم الدوال (Functions) في برامجنا؟</li>
+          <li>في أي المجالات تتفوق C++ بوضوح؟</li>
+        </ol>
+
+        <div class="read-more-box">
+          <h3>روابط للمزيد والتوسع</h3>
+          <div class="read-more-links">
+            <a href="https://ar.wikipedia.org/wiki/سي%2B%2B" target="_blank" rel="noopener">لغة C++ — ويكيبيديا ↗</a>
+            <a href="https://www.learncpp.com/" target="_blank" rel="noopener">موقع LearnCpp التعليمي ↗</a>
+            <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noopener">C++ — W3Schools ↗</a>
+          </div>
+        </div>
+
+        <div class="lesson-nav">
+          <a href="java.html">← السابق: لغة Java</a>
+          <a href="../networks.html">التالي: قسم الشبكات →</a>
+        </div>
+      </article>
+    </main>
+
+    <footer>
+      <div class="footer-brand">
+        <img src="../../images/log.png" alt="TECH LINK" />
+        <strong>TECH <em>LINK</em></strong>
+        <small>معرفة تقنية ... لمستقبل أفضل</small>
+      </div>
+      <div class="footer-links">
+        <a href="../about.html">من نحن</a>
+        <a href="../privacy.html">سياسة الخصوصية</a>
+        <a href="../terms.html">شروط الاستخدام</a>
+        <a href="../../index.html#categories">خريطة الموقع</a>
+      </div>
+      <div class="copyright">© 2026 TECH LINK - جميع الحقوق محفوظة</div>
+    </footer>
+
+    <button class="scroll-top-btn" id="scrollTopBtn" aria-label="العودة للأعلى">↑</button>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script src="../../js/nav.js"></script>
+    <script src="../../js/search-data.js"></script>
+    <script src="../../js/search.js"></script>
+    <script src="../../js/lessons.js"></script>
+  </body>
+</html>

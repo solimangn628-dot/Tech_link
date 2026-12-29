@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="دليل شامل في الذكاء الاصطناعي: المفهوم، الأنواع، تعلم الآلة، التعلم العميق، النماذج اللغوية والتطبيقات العملية."
+    />
+    <title>الذكاء الاصطناعي | TECH LINK</title>
+    <link rel="stylesheet" href="../css/base.css" />
+    <link rel="stylesheet" href="../css/lessons.css" />
+    <link rel="stylesheet" href="../css/sections/ai.css" />
+    <link rel="stylesheet" href="../css/responsive.css" />
+  </head>
+  <body data-root="../">
+    <div class="reading-progress" aria-hidden="true"></div>
+
+    <div class="top-strip">
+      <div class="top-badges">
+        <a class="top-badge-link" href="cybersecurity.html">الأمن السيبراني</a>
+        <a class="top-badge-link" href="networks.html">الشبكات</a>
+        <a class="top-badge-link" href="programming.html">البرمجة</a>
+      </div>
+      <div class="top-links">
+        <span>Technology</span><b>•</b><span>Cybersecurity</span><b>•</b
+        ><span>Education</span>
+      </div>
+      <div class="top-note">معًا نحو عالم تقني أكثر أمانًا <span>♢</span></div>
+    </div>
+
+    <header class="main-header">
+      <a class="brand" href="../index.html">
+        <img src="../images/log.png" alt="شعار TECH LINK" />
+        <span>
+          <strong>TECH <em>LINK</em></strong>
+          <small>Your Gateway to the Technology World</small>
+        </span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="فتح القائمة" aria-expanded="false">☰</button>
+      <nav id="mainNav" aria-label="التنقل الرئيسي">
+        <a href="../index.html">الرئيسية</a>
+        <a href="news.html">الأخبار التقنية</a>
+        <a href="cybersecurity.html">الأمن السيبراني</a>
+        <a href="networks.html">الشبكات</a>
+        <a href="programming.html">البرمجة</a>
+        <a class="active" href="ai.html">الذكاء الاصطناعي</a>
+        <a href="about.html">من نحن</a>
+      </nav>
+      <div class="search-wrap">
+        <form class="site-search" id="searchForm" role="search">
+          <input id="siteSearch" type="search" placeholder="ابحث عن درس أو موضوع..." aria-label="ابحث في الموقع" autocomplete="off" />
+          <button type="submit" aria-label="بحث">⌕</button>
+        </form>
+        <div class="search-results" id="searchResults" role="listbox"></div>
+      </div>
+    </header>
+
+    <section class="page-hero">
+      <div class="page-hero-inner">
+        <div class="breadcrumbs">
+          <a href="../index.html">الرئيسية</a><span>/</span><span>الذكاء الاصطناعي</span>
+        </div>
+        <h1>الذكاء الاصطناعي (Artificial Intelligence)</h1>
+        <p class="subtitle">فهم التقنية التي تغيّر مستقبل العالم الرقمي</p>
+        <p class="lead">
+          دليل تعليمي مبسّط وشامل يشرح مفهوم الذكاء الاصطناعي، الفرق بين تعلم الآلة
+          والتعلم العميق، النماذج اللغوية الكبيرة، وأهم استخداماته ومخاطره.
+        </p>
+        <div class="lesson-meta">
+          <span class="meta-pill">المستوى: مبتدئ إلى متوسط</span>
+          <span class="meta-pill">القسم: الذكاء الاصطناعي</span>
+          <span class="meta-pill">وقت القراءة: 7 دقائق</span>
+        </div>
+      </div>
+    </section>
+
+    <main class="lesson-layout">
+      <aside class="lesson-sidebar">
+        <h3>محتويات الدليل</h3>
+        <ul class="toc-list">
+          <li><a href="#intro">1. ما هو الذكاء الاصطناعي؟</a></li>
+          <li><a href="#branches">2. فروع الذكاء الاصطناعي</a></li>
+          <li><a href="#types">3. أنواع الذكاء الاصطناعي</a></li>
+          <li><a href="#llms">4. النماذج اللغوية والذكاء التوليدي</a></li>
+          <li><a href="#applications">5. تطبيقات عملية</a></li>
+          <li><a href="#cyber-ai">6. علاقته بالأمن السيبراني</a></li>
+          <li><a href="#ethics">7. التحديات والأخلاقيات</a></li>
+          <li><a href="#glossary">8. مصطلحات مهمة</a></li>
+          <li><a href="#quiz">9. أسئلة للمراجعة</a></li>
+        </ul>
+      </aside>
+
+      <article class="lesson-article">
+        <img
+          class="lesson-hero-img"
+          src="../images/artificial-intelligence.jpg"
+          alt="الذكاء الاصطناعي"
+        />
+
+        <h2 id="intro">1. ما هو الذكاء الاصطناعي؟</h2>
+        <p>
+          <strong>الذكاء الاصطناعي (Artificial Intelligence - AI)</strong> هو فرع
+          من علوم الحاسوب يهدف إلى بناء أنظمة وبرمجيات قادرة على تنفيذ مهام تتطلب
+          عادةً ذكاءً بشرياً، مثل الفهم والتعلم والتفكير والتعرف على الصور والصوت
+          واتخاذ القرارات.
+        </p>
+        <p>
+          بدلاً من كتابة آلاف القواعد اليدوية لكل حالة، تعتمد الأنظمة الحديثة على
+          <strong>البيانات والخوارزميات</strong> لتتعلم الأنماط تلقائياً وتتحسن مع
+          زيادة التدريب والخبرة.
+        </p>
+
+        <h2 id="branches">2. فروع الذكاء الاصطناعي الأساسية</h2>
+        <div class="info-grid">
+          <div class="info-card">
+            <h4>تعلم الآلة (Machine Learning)</h4>
+            <p>
+              تدريب النماذج على بيانات تاريخية لتتوقع نتائج جديدة مثل اكتشاف الرسائل
+              المزعجة أو توقع أسعار العقارات.
+            </p>
+          </div>
+          <div class="info-card">
+            <h4>التعلم العميق (Deep Learning)</h4>
+            <p>
+              يعتمد على شبكات عصبية اصطناعية متعددة الطبقات لفهم البيانات المعقدة
+              كالصور والفيديو والصوت.
+            </p>
+          </div>
+          <div class="info-card">
+            <h4>معالجة اللغة الطبيعية (NLP)</h4>
+            <p>
+              تمكين الحاسوب من فهم اللغة البشرية وترجمتها وتلخيصها والرد على
+              الأسئلة بطريقة طبيعية.
+            </p>
+          </div>
+          <div class="info-card">
+            <h4>الرؤية الحاسوبية (Computer Vision)</h4>
+            <p>
+              تحليل الصور ومقاطع الفيديو للتعرف على الوجوه والأشياء واللافتات
+              والأعطال الطبية أو الصناعية.
+            </p>
+          </div>
+        </div>
+
+        <h2 id="types">3. مقارنة بين أنواع الذكاء الاصطناعي</h2>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>النوع</th>
+                <th>الوصف</th>
+                <th>أمثلة / الحالة</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>الذكاء الضيق (ANI)</strong></td>
+                <td>مصمم لإنجاز مهمة محددة بكفاءة عالية جداً.</td>
+                <td>المساعدات الصوتية، أنظمة التوصية، الترجمة الآلية (متوفر حالياً).</td>
+              </tr>
+              <tr>
+                <td><strong>الذكاء العام (AGI)</strong></td>
+                <td>قادر على فهم وتعلم أي مهمة فكرية يستطيع الإنسان إنجازها.</td>
+                <td>لا يزال قيد البحث والتطوير النظري والتقني.</td>
+              </tr>
+              <tr>
+                <td><strong>الذكاء الفائق (ASI)</strong></td>
+                <td>يفوق الذكاء البشري في الإبداع والتحليل واتخاذ القرار.</td>
+                <td>مفهوم مستقبلي افتراضي غير موجود حالياً.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2 id="llms">4. النماذج اللغوية الكبيرة والذكاء التوليدي</h2>
+        <p>
+          شهدت السنوات الأخيرة طفرة كبيرة في <strong>الذكاء الاصطناعي التوليدي</strong>
+          (Generative AI)، وهو نوع قادر على إنشاء نصوص، أكواد برمجية، صور، صوتيات
+          ومقاطع فيديو جديدة اعتماداً على أوامر المستخدم (Prompts).
+        </p>
+        <div class="callout tip">
+          <strong>نصيحة لكتابة أمر (Prompt) احترافي:</strong>
+          <p>
+            حدّد دور النموذج، واذكر السياق والمستوى المطلوب، واطلب تنسيق الإجابة
+            بوضوح (مثل نقاط أو جدول أو كود مع شرح).
+          </p>
+        </div>
+
+        <h2 id="applications">5. تطبيقات عملية في حياتنا اليومية</h2>
+        <ul>
+          <li><strong>التعليم:</strong> تلخيص الدروس، شرح المفاهيم الصعبة، وتوليد أسئلة مراجعة.</li>
+          <li><strong>البرمجة:</strong> المساعدة في كتابة الكود، اكتشاف الأخطاء، واقتراح تحسينات.</li>
+          <li><strong>الطب:</strong> تحليل صور الأشعة واكتشاف الأمراض مبكراً.</li>
+          <li><strong>التجارة والخدمات:</strong> أنظمة التوصية، روبوتات الدردشة، وكشف الاحتيال المالي.</li>
+          <li><strong>النقل:</strong> أنظمة مساعدة السائق والمركبات ذاتية القيادة.</li>
+        </ul>
+
+        <h2 id="cyber-ai">6. علاقة الذكاء الاصطناعي بالأمن السيبراني</h2>
+        <p>
+          يُستخدم الذكاء الاصطناعي في الأمن السيبراني من قِبل المدافعين والمهاجمين
+          على حدٍ سواء:
+        </p>
+        <ul>
+          <li><strong>في الدفاع:</strong> رصد السلوك غير الطبيعي في الشبكات، تحليل السجلات الضخمة، واكتشاف البرمجيات الخبيثة بسرعة.</li>
+          <li><strong>في الهجوم:</strong> إنشاء رسائل تصيد إلكتروني مقنعة أو استغلال التزييف العميق (Deepfake).</li>
+        </ul>
+        <div class="callout warning">
+          <strong>تنبيه أمني مهم:</strong>
+          <p>
+            لا تشارك كلمات المرور أو البيانات السرية أو مفاتيح الـ API مع أي أداة
+            ذكاء اصطناعي عامة.
+          </p>
+        </div>
+
+        <h2 id="ethics">7. التحديات والأخلاقيات</h2>
+        <ul>
+          <li><strong>الهلوسة (Hallucination):</strong> قد يقدم النموذج معلومات غير دقيقة بأسلوب واثق، لذا يجب التحقق من المصادر الموثوقة.</li>
+          <li><strong>الخصوصية:</strong> حماية بيانات المستخدمين من الاستخدام غير المصرح به.</li>
+          <li><strong>التحيز (Bias):</strong> إذا كانت بيانات التدريب منحازة، فستكون النتائج كذلك.</li>
+          <li><strong>الأمانة الأكاديمية:</strong> استخدام الذكاء الاصطناعي كأداة مساعدة للفهم وليس للنسخ الأعمى.</li>
+        </ul>
+
+        <h2 id="glossary">8. مصطلحات مهمة</h2>
+        <div class="glossary-grid">
+          <div class="glossary-item"><strong>AI</strong>: الذكاء الاصطناعي</div>
+          <div class="glossary-item"><strong>ML</strong>: تعلم الآلة</div>
+          <div class="glossary-item"><strong>DL</strong>: التعلم العميق</div>
+          <div class="glossary-item"><strong>LLM</strong>: نموذج لغوي كبير</div>
+          <div class="glossary-item"><strong>Prompt</strong>: الأمر أو السؤال الموجّه للنموذج</div>
+          <div class="glossary-item"><strong>Neural Network</strong>: الشبكة العصبية</div>
+        </div>
+
+        <h2 id="quiz">9. أسئلة للمراجعة</h2>
+        <ol class="quiz-list">
+          <li>ما الفرق بين الذكاء الاصطناعي وتعلم الآلة والتعلم العميق؟</li>
+          <li>اذكر مثالين على الذكاء الاصطناعي الضيق (ANI) تستخدمهما يومياً.</li>
+          <li>كيف يُساعد الذكاء الاصطناعي فرق الأمن السيبراني؟</li>
+          <li>لماذا يجب التحقق من المعلومات التي تولدها النماذج اللغوية؟</li>
+        </ol>
+
+        <div class="read-more-box">
+          <h3>روابط للمزيد والتوسع</h3>
+          <div class="read-more-links">
+            <a href="https://ar.wikipedia.org/wiki/ذكاء_اصطناعي" target="_blank" rel="noopener">الذكاء الاصطناعي — ويكيبيديا ↗</a>
+            <a href="https://ar.wikipedia.org/wiki/تعلم_الآلة" target="_blank" rel="noopener">تعلم الآلة — ويكيبيديا ↗</a>
+            <a href="https://ar.wikipedia.org/wiki/تعلم_عميق" target="_blank" rel="noopener">التعلم العميق — ويكيبيديا ↗</a>
+            <a href="https://cloud.google.com/learn/what-is-artificial-intelligence" target="_blank" rel="noopener">دليل Google Cloud حول AI ↗</a>
+          </div>
+        </div>
+
+        <div class="lesson-nav">
+          <a href="cybersecurity.html">← السابق: الأمن السيبراني</a>
+          <a href="topics/information-security.html">التالي: أمن المعلومات →</a>
+        </div>
+      </article>
+    </main>
+
+    <footer>
+      <div class="footer-brand">
+        <img src="../images/log.png" alt="TECH LINK" />
+        <strong>TECH <em>LINK</em></strong>
+        <small>معرفة تقنية ... لمستقبل أفضل</small>
+      </div>
+      <div class="footer-links">
+        <a href="about.html">من نحن</a>
+        <a href="privacy.html">سياسة الخصوصية</a>
+        <a href="terms.html">شروط الاستخدام</a>
+        <a href="../index.html#categories">خريطة الموقع</a>
+      </div>
+      <div class="copyright">© 2026 TECH LINK - جميع الحقوق محفوظة</div>
+    </footer>
+
+    <button class="scroll-top-btn" id="scrollTopBtn" aria-label="العودة للأعلى">↑</button>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script src="../js/nav.js"></script>
+    <script src="../js/search-data.js"></script>
+    <script src="../js/search.js"></script>
+    <script src="../js/lessons.js"></script>
+  </body>
+</html>

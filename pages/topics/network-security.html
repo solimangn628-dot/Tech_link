@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>أمن الشبكات | TECH LINK</title>
+    <link rel="stylesheet" href="../../css/base.css" />
+    <link rel="stylesheet" href="../../css/lessons.css" />
+    <link rel="stylesheet" href="../../css/sections/cybersecurity.css" />
+    <link rel="stylesheet" href="../../css/responsive.css" />
+  </head>
+  <body data-root="../../">
+    <div class="reading-progress" aria-hidden="true"></div>
+
+    <div class="top-strip">
+      <div class="top-badges">
+        <a class="top-badge-link" href="../cybersecurity.html">الأمن السيبراني</a>
+        <a class="top-badge-link" href="../networks.html">الشبكات</a>
+        <a class="top-badge-link" href="../programming.html">البرمجة</a>
+      </div>
+      <div class="top-links">
+        <span>Technology</span><b>•</b><span>Cybersecurity</span><b>•</b><span>Education</span>
+      </div>
+      <div class="top-note">معًا نحو عالم تقني أكثر أمانًا <span>♢</span></div>
+    </div>
+
+    <header class="main-header">
+      <a class="brand" href="../../index.html">
+        <img src="../../images/log.png" alt="شعار TECH LINK" />
+        <span><strong>TECH <em>LINK</em></strong><small>Your Gateway to the Technology World</small></span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="فتح القائمة" aria-expanded="false">☰</button>
+      <nav id="mainNav" aria-label="التنقل الرئيسي">
+        <a href="../../index.html">الرئيسية</a>
+        <a href="../news.html">الأخبار التقنية</a>
+        <a class="active" href="../cybersecurity.html">الأمن السيبراني</a>
+        <a href="../networks.html">الشبكات</a>
+        <a href="../programming.html">البرمجة</a>
+        <a href="../ai.html">الذكاء الاصطناعي</a>
+        <a href="../about.html">من نحن</a>
+      </nav>
+      <div class="search-wrap">
+        <form class="site-search" id="searchForm" role="search">
+          <input id="siteSearch" type="search" placeholder="ابحث عن درس أو موضوع..." aria-label="ابحث في الموقع" autocomplete="off" />
+          <button type="submit" aria-label="بحث">⌕</button>
+        </form>
+        <div class="search-results" id="searchResults" role="listbox"></div>
+      </div>
+    </header>
+
+    <section class="page-hero">
+      <div class="page-hero-inner">
+        <div class="breadcrumbs">
+          <a href="../../index.html">الرئيسية</a><span>/</span>
+          <a href="../cybersecurity.html">الأمن السيبراني</a><span>/</span>
+          <span>أمن الشبكات</span>
+        </div>
+        <h1>أمن الشبكات (Network Security)</h1>
+        <p class="subtitle">تأمين الاتصالات وحماية الأجهزة من التهديدات الرقمية</p>
+        <p class="lead">
+          تعرّف على جدران الحماية، الشبكات الافتراضية الخاصة VPN، التشفير، أنظمة
+          كشف التسلل، وأهم نصائح تأمين شبكات Wi-Fi المنزلية.
+        </p>
+        <div class="lesson-meta">
+          <span class="meta-pill">المستوى: مبتدئ → متوسط</span>
+          <span class="meta-pill">وقت القراءة: 6 دقائق</span>
+        </div>
+      </div>
+    </section>
+
+    <main class="lesson-layout">
+      <aside class="lesson-sidebar">
+        <h3>محتويات الدرس</h3>
+        <ul class="toc-list">
+          <li><a href="#intro">1. ما هو أمن الشبكات؟</a></li>
+          <li><a href="#tools">2. أهم تقنيات الحماية</a></li>
+          <li><a href="#wifi">3. تأمين شبكة Wi-Fi المنزلية</a></li>
+          <li><a href="#attacks">4. هجمات شبكات شائعة</a></li>
+          <li><a href="#quiz">5. أسئلة للمراجعة</a></li>
+        </ul>
+      </aside>
+
+      <article class="lesson-article">
+        <h2 id="intro">1. ما هو أمن الشبكات؟</h2>
+        <p>
+          <strong>أمن الشبكات</strong> هو مجموعة التقنيات والسياسات والأجهزة التي
+          تحمي الشبكات والبيانات المتبادلة عبرها من الوصول غير المصرح به أو
+          التنصت أو التلاعب أو التعطيل.
+        </p>
+
+        <h2 id="tools">2. أهم تقنيات حماية الشبكات</h2>
+        <div class="info-grid">
+          <div class="info-card">
+            <h4>جدار الحماية (Firewall)</h4>
+            <p>يفحص حركة البيانات الواردة والصادرة ويسمح بها أو يحظرها وفق قواعد محددة.</p>
+          </div>
+          <div class="info-card">
+            <h4>التشفير (Encryption)</h4>
+            <p>يحوّل البيانات إلى صيغة مشفّرة غير مفهومة لمن لا يملك مفتاح فك التشفير.</p>
+          </div>
+          <div class="info-card">
+            <h4>الشبكة الافتراضية (VPN)</h4>
+            <p>تنشئ نفقاً مشفّراً لحماية اتصالك خاصةً عند استخدام شبكات Wi-Fi العامة.</p>
+          </div>
+          <div class="info-card">
+            <h4>IDS / IPS</h4>
+            <p>أنظمة لكشف التسلل (IDS) ومنعه تلقائياً (IPS) عند رصد نشاط مشبوه في الشبكة.</p>
+          </div>
+        </div>
+
+        <h2 id="wifi">3. خطوات تأمين شبكة Wi-Fi المنزلية</h2>
+        <ul>
+          <li>غيّر كلمة مرور صفحة إعدادات الموجّه (Router) الافتراضية فوراً.</li>
+          <li>فعّل بروتوكول تشفير حديث مثل <strong>WPA3</strong> أو <strong>WPA2-AES</strong>.</li>
+          <li>عطّل ميزة <strong>WPS</strong> لأنها تحتوي على ثغرات معروفة.</li>
+          <li>حدّث البرنامج الثابت (Firmware) للموجّه باستمرار.</li>
+          <li>أنشئ شبكة ضيوف (Guest Network) منفصلة للزوار أو أجهزة المنزل الذكي.</li>
+        </ul>
+
+        <h2 id="attacks">4. هجمات شبكات شائعة</h2>
+        <ul>
+          <li><strong>هجوم الرجل في المنتصف (MITM):</strong> اعتراض الاتصال بين طرفين للتنصت أو التعديل.</li>
+          <li><strong>هجمات حجب الخدمة (DDoS):</strong> إغراق الخادم بطلبات ضخمة لإيقاف الخدمة.</li>
+          <li><strong>فحص المنافذ (Port Scanning):</strong> البحث عن خدمات مفتوحة أو ضعيفة على الشبكة.</li>
+        </ul>
+
+        <h2 id="quiz">5. أسئلة للمراجعة</h2>
+        <ol class="quiz-list">
+          <li>ما الفرق بين جدار الحماية (Firewall) وVPN؟</li>
+          <li>لماذا يُنصح بتعطيل ميزة WPS في الراوتر المنزلي؟</li>
+          <li>ما المقصود بهجوم حجب الخدمة (DDoS)؟</li>
+        </ol>
+
+        <div class="read-more-box">
+          <h3>روابط للمزيد والتوسع</h3>
+          <div class="read-more-links">
+            <a href="https://ar.wikipedia.org/wiki/أمن_الشبكات" target="_blank" rel="noopener">أمن الشبكات — ويكيبيديا ↗</a>
+            <a href="https://www.cloudflare.com/learning/security/what-is-a-firewall/" target="_blank" rel="noopener">شرح جدار الحماية — Cloudflare ↗</a>
+          </div>
+        </div>
+
+        <div class="lesson-nav">
+          <a href="../cybersecurity.html">← العودة لقسم الأمن السيبراني</a>
+          <a href="information-security.html">التالي: أمن المعلومات →</a>
+        </div>
+      </article>
+    </main>
+
+    <footer>
+      <div class="footer-brand">
+        <img src="../../images/log.png" alt="TECH LINK" />
+        <strong>TECH <em>LINK</em></strong>
+        <small>معرفة تقنية ... لمستقبل أفضل</small>
+      </div>
+      <div class="footer-links">
+        <a href="../about.html">من نحن</a>
+        <a href="../privacy.html">سياسة الخصوصية</a>
+        <a href="../terms.html">شروط الاستخدام</a>
+        <a href="../../index.html#categories">خريطة الموقع</a>
+      </div>
+      <div class="copyright">© 2026 TECH LINK - جميع الحقوق محفوظة</div>
+    </footer>
+
+    <button class="scroll-top-btn" id="scrollTopBtn" aria-label="العودة للأعلى">↑</button>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script src="../../js/nav.js"></script>
+    <script src="../../js/search-data.js"></script>
+    <script src="../../js/search.js"></script>
+    <script src="../../js/lessons.js"></script>
+  </body>
+</html>

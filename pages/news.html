@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="الأخبار التقنية في TECH LINK: آخر مستجدات الأمن السيبراني، أنظمة Windows، والذكاء الاصطناعي."
+    />
+    <title>الأخبار التقنية | TECH LINK</title>
+    <link rel="stylesheet" href="../css/base.css" />
+    <link rel="stylesheet" href="../css/lessons.css" />
+    <link rel="stylesheet" href="../css/sections/news.css" />
+    <link rel="stylesheet" href="../css/responsive.css" />
+  </head>
+  <body data-root="../">
+    <div class="reading-progress" aria-hidden="true"></div>
+
+    <div class="top-strip">
+      <div class="top-badges">
+        <a class="top-badge-link" href="cybersecurity.html">الأمن السيبراني</a>
+        <a class="top-badge-link" href="networks.html">الشبكات</a>
+        <a class="top-badge-link" href="programming.html">البرمجة</a>
+      </div>
+      <div class="top-links">
+        <span>Technology</span><b>•</b><span>Cybersecurity</span><b>•</b
+        ><span>Education</span>
+      </div>
+      <div class="top-note">معًا نحو عالم تقني أكثر أمانًا <span>♢</span></div>
+    </div>
+
+    <header class="main-header">
+      <a class="brand" href="../index.html">
+        <img src="../images/log.png" alt="شعار TECH LINK" />
+        <span>
+          <strong>TECH <em>LINK</em></strong>
+          <small>Your Gateway to the Technology World</small>
+        </span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="فتح القائمة" aria-expanded="false">☰</button>
+      <nav id="mainNav" aria-label="التنقل الرئيسي">
+        <a href="../index.html">الرئيسية</a>
+        <a class="active" href="news.html">الأخبار التقنية</a>
+        <a href="cybersecurity.html">الأمن السيبراني</a>
+        <a href="networks.html">الشبكات</a>
+        <a href="programming.html">البرمجة</a>
+        <a href="ai.html">الذكاء الاصطناعي</a>
+        <a href="about.html">من نحن</a>
+      </nav>
+      <div class="search-wrap">
+        <form class="site-search" id="searchForm" role="search">
+          <input id="siteSearch" type="search" placeholder="ابحث عن درس أو موضوع..." aria-label="ابحث في الموقع" autocomplete="off" />
+          <button type="submit" aria-label="بحث">⌕</button>
+        </form>
+        <div class="search-results" id="searchResults" role="listbox"></div>
+      </div>
+    </header>
+
+    <section class="page-hero">
+      <div class="page-hero-inner">
+        <div class="breadcrumbs">
+          <a href="../index.html">الرئيسية</a><span>/</span><span>الأخبار التقنية</span>
+        </div>
+        <h1>الأخبار التقنية والتنبيهات</h1>
+        <p class="subtitle">ابقَ على اطلاع دائم بأهم مستجدات عالم التكنولوجيا</p>
+        <p class="lead">
+          ملخصات تقنية واضحة مع نصائح عملية للحماية وروابط لمصادر رسمية للتعمق
+          ومتابعة التحديثات.
+        </p>
+      </div>
+    </section>
+
+    <main class="page-section">
+      <div class="news-feed">
+        <!-- الخبر 1 -->
+        <article class="news-full-card" id="windows-vuln">
+          <img src="../images/tech_link_tech_news.jpg" alt="ثغرات Windows الأمنية" />
+          <div class="news-full-body">
+            <div class="news-meta">
+              <span class="article-tag">أمن أنظمة التشغيل</span>
+              <time>25 نوفمبر 2026</time>
+            </div>
+            <h2>اكتشاف ثغرة أمنية جديدة في Windows — كيف تحمي جهازك؟</h2>
+            <p>
+              تُعد التحديثات الأمنية الدورية لأنظمة التشغيل خط الدفاع الأول ضد
+              الثغرات التي قد تسمح للمهاجمين بتنفيذ أوامر عن بُعد أو رفع صلاحيات
+              المستخدم داخل النظام.
+            </p>
+            <p>
+              <strong>خطوات الحماية الموصى بها:</strong> افتح الإعدادات ثم
+              <code>Windows Update</code> وتأكد من تثبيت أحدث التحديثات، وفعل
+              جدار الحماية المدمج وتجنب تشغيل ملفات غير موثوقة.
+            </p>
+            <div class="card-actions">
+              <a class="primary-link" href="topics/operating-systems.html">اقرأ شرح أنظمة التشغيل</a>
+              <a class="more-link" href="https://msrc.microsoft.com/update-guide" target="_blank" rel="noopener">دليل تحديثات Microsoft الأمنية ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- الخبر 2 -->
+        <article class="news-full-card" id="ai-updates">
+          <img src="../images/artificial-intelligence.jpg" alt="تطورات الذكاء الاصطناعي" />
+          <div class="news-full-body">
+            <div class="news-meta">
+              <span class="article-tag">ذكاء اصطناعي</span>
+              <time>24 نوفمبر 2026</time>
+            </div>
+            <h2>تطورات جديدة في الذكاء الاصطناعي والوكلاء البرمجيين</h2>
+            <p>
+              تشهد أدوات الذكاء الاصطناعي التوليدي تطوراً متسارعاً في قدرات فهم
+              النصوص والصور والصوت، بالإضافة إلى مساعدة المبرمجين والطلاب في
+              كتابة الأكواد وشرح المفاهيم المعقدة وتحليل البيانات.
+            </p>
+            <p>
+              ينصح الخبراء بالتركيز على تعلم أساسيات التفكير البرمجي والقدرة على
+              التحقق من مخرجات الذكاء الاصطناعي لضمان الدقة والأمان.
+            </p>
+            <div class="card-actions">
+              <a class="primary-link" href="ai.html">اقرأ دليل الذكاء الاصطناعي</a>
+              <a class="more-link" href="https://ar.wikipedia.org/wiki/ذكاء_اصطناعي_توليدي" target="_blank" rel="noopener">اقرأ المزيد في ويكيبيديا ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- الخبر 3 -->
+        <article class="news-full-card" id="phishing-alert">
+          <img src="../images/tech_link_cybersecurity.jpg" alt="هجمات التصيد الإلكتروني" />
+          <div class="news-full-body">
+            <div class="news-meta">
+              <span class="article-tag">تنبيه أمني</span>
+              <time>23 نوفمبر 2026</time>
+            </div>
+            <h2>تحذير من حملات التصيد الإلكتروني (Phishing)</h2>
+            <p>
+              تعتمد هجمات التصيد الإلكتروني على خداع المستخدم عبر رسائل بريد أو
+              رسائل نصية تبدو وكأنها من جهة رسمية (مثل بنك أو جامعة أو خدمة
+              تواصل)، لدفعه إلى النقر على رابط مزيف وإدخال بيانات دخوله.
+            </p>
+            <p>
+              <strong>كيف تكتشفها؟</strong> تحقّق من عنوان المرسل، وراجع رابط
+              الموقع قبل النقر، وانتبه لأسلوب الاستعجال والتخويف، وفعّل المصادقة
+              الثنائية (2FA) لجميع حساباتك.
+            </p>
+            <div class="card-actions">
+              <a class="primary-link" href="topics/information-security.html">اقرأ درس أمن المعلومات</a>
+              <a class="more-link" href="https://ar.wikipedia.org/wiki/تصيد_احتيالي" target="_blank" rel="noopener">اقرأ المزيد في ويكيبيديا ↗</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </main>
+
+    <footer>
+      <div class="footer-brand">
+        <img src="../images/log.png" alt="TECH LINK" />
+        <strong>TECH <em>LINK</em></strong>
+        <small>معرفة تقنية ... لمستقبل أفضل</small>
+      </div>
+      <div class="footer-links">
+        <a href="about.html">من نحن</a>
+        <a href="privacy.html">سياسة الخصوصية</a>
+        <a href="terms.html">شروط الاستخدام</a>
+        <a href="../index.html#categories">خريطة الموقع</a>
+      </div>
+      <div class="copyright">© 2026 TECH LINK - جميع الحقوق محفوظة</div>
+    </footer>
+
+    <button class="scroll-top-btn" id="scrollTopBtn" aria-label="العودة للأعلى">↑</button>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script src="../js/nav.js"></script>
+    <script src="../js/search-data.js"></script>
+    <script src="../js/search.js"></script>
+    <script src="../js/lessons.js"></script>
+  </body>
+</html>

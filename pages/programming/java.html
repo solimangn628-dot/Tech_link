@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>تعلم Java | TECH LINK</title>
+    <link rel="stylesheet" href="../../css/base.css" />
+    <link rel="stylesheet" href="../../css/lessons.css" />
+    <link rel="stylesheet" href="../../css/sections/programming.css" />
+    <link rel="stylesheet" href="../../css/responsive.css" />
+  </head>
+  <body data-root="../../">
+    <div class="reading-progress" aria-hidden="true"></div>
+
+    <div class="top-strip">
+      <div class="top-badges">
+        <a class="top-badge-link" href="../cybersecurity.html">الأمن السيبراني</a>
+        <a class="top-badge-link" href="../networks.html">الشبكات</a>
+        <a class="top-badge-link" href="../programming.html">البرمجة</a>
+      </div>
+      <div class="top-links">
+        <span>Technology</span><b>•</b><span>Cybersecurity</span><b>•</b><span>Education</span>
+      </div>
+      <div class="top-note">معًا نحو عالم تقني أكثر أمانًا <span>♢</span></div>
+    </div>
+
+    <header class="main-header">
+      <a class="brand" href="../../index.html">
+        <img src="../../images/log.png" alt="شعار TECH LINK" />
+        <span><strong>TECH <em>LINK</em></strong><small>Your Gateway to the Technology World</small></span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="فتح القائمة" aria-expanded="false">☰</button>
+      <nav id="mainNav" aria-label="التنقل الرئيسي">
+        <a href="../../index.html">الرئيسية</a>
+        <a href="../news.html">الأخبار التقنية</a>
+        <a href="../cybersecurity.html">الأمن السيبراني</a>
+        <a href="../networks.html">الشبكات</a>
+        <a class="active" href="../programming.html">البرمجة</a>
+        <a href="../ai.html">الذكاء الاصطناعي</a>
+        <a href="../about.html">من نحن</a>
+      </nav>
+      <div class="search-wrap">
+        <form class="site-search" id="searchForm" role="search">
+          <input id="siteSearch" type="search" placeholder="ابحث عن درس أو موضوع..." aria-label="ابحث في الموقع" autocomplete="off" />
+          <button type="submit" aria-label="بحث">⌕</button>
+        </form>
+        <div class="search-results" id="searchResults" role="listbox"></div>
+      </div>
+    </header>
+
+    <section class="page-hero">
+      <div class="page-hero-inner">
+        <div class="breadcrumbs">
+          <a href="../../index.html">الرئيسية</a><span>/</span>
+          <a href="../programming.html">البرمجة</a><span>/</span>
+          <span>Java</span>
+        </div>
+        <h1>تعلم لغة Java</h1>
+        <p class="subtitle">لغة التطبيقات والأنظمة والبرمجة كائنية التوجه</p>
+        <p class="lead">
+          اكتشف أساسيات لغة Java من المتغيرات والشروط والحلقات وحتى البرمجة كائنية
+          التوجه OOP مع أمثلة جاهزة للتطبيق.
+        </p>
+        <div class="lesson-meta">
+          <span class="meta-pill">المستوى: مبتدئ → متوسط</span>
+          <span class="meta-pill">وقت القراءة: 7 دقائق</span>
+        </div>
+      </div>
+    </section>
+
+    <main class="lesson-layout">
+      <aside class="lesson-sidebar">
+        <h3>محتويات الدرس</h3>
+        <ul class="toc-list">
+          <li><a href="#intro">1. ما هي Java؟</a></li>
+          <li><a href="#features">2. أهم مميزات Java</a></li>
+          <li><a href="#hello">3. أول برنامج Java</a></li>
+          <li><a href="#vars">4. المتغيرات وأنواع البيانات</a></li>
+          <li><a href="#conditions">5. الشروط والحلقات</a></li>
+          <li><a href="#oop">6. البرمجة كائنية التوجه OOP</a></li>
+          <li><a href="#quiz">7. أسئلة للمراجعة</a></li>
+        </ul>
+      </aside>
+
+      <article class="lesson-article">
+        <h2 id="intro">1. ما هي لغة Java؟</h2>
+        <p>
+          <strong>Java</strong> لغة برمجة قوية ومشهورة متعددة الاستخدامات، تُستخدم
+          في تطوير تطبيقات سطح المكتب، تطبيقات Android، أنظمة الشركات والبنوك،
+          وخوادم الويب. وتشتهر بشعارها: <em>«اكتب مرة واحدة وشغّل في أي مكان»</em>
+          بفضل آلة Java الافتراضية (JVM).
+        </p>
+
+        <h2 id="features">2. أهم مميزات Java</h2>
+        <ul>
+          <li><strong>متعددة المنصات:</strong> تعمل على Windows وLinux وmacOS دون إعادة كتابة الكود.</li>
+          <li><strong>تدعم OOP بقوة:</strong> تنظم الكود داخل أصناف (Classes) وكائنات (Objects).</li>
+          <li><strong>إدارة الذاكرة تلقائياً:</strong> عبر جامع القمامة (Garbage Collector).</li>
+          <li><strong>آمنة وموثوقة:</strong> ومطلوبة بكثرة في سوق العمل والجامعات.</li>
+        </ul>
+
+        <h2 id="hello">3. أول برنامج بلغة Java</h2>
+        <pre dir="ltr"><code>public class Main {
+    public static void main(String[] args) {
+        System.out.println("Hello World!");
+    }
+}</code></pre>
+        <ul>
+          <li><code>public class Main</code>: تعريف الصنف الرئيسي للبرنامج.</li>
+          <li><code>main</code>: نقطة البداية التي يبدأ عندها تنفيذ البرنامج.</li>
+          <li><code>System.out.println</code>: طباعة النص على الشاشة مع سطر جديد.</li>
+        </ul>
+
+        <h2 id="vars">4. المتغيرات وأنواع البيانات</h2>
+        <pre dir="ltr"><code>int age = 20;
+double price = 49.99;
+boolean isStudent = true;
+char grade = 'A';
+String name = "Ahmed";
+
+System.out.println("Name: " + name + ", Age: " + age);</code></pre>
+
+        <h2 id="conditions">5. الشروط والحلقات (if / for)</h2>
+        <pre dir="ltr"><code>int score = 85;
+
+if (score >= 90) {
+    System.out.println("ممتاز");
+} else if (score >= 60) {
+    System.out.println("ناجح");
+} else {
+    System.out.println("يحتاج مراجعة");
+}
+
+for (int i = 1; i <= 5; i++) {
+    System.out.println("العدد: " + i);
+}</code></pre>
+
+        <h2 id="oop">6. مبادئ البرمجة كائنية التوجه (OOP)</h2>
+        <div class="info-grid">
+          <div class="info-card"><h4>التغليف (Encapsulation)</h4><p>إخفاء البيانات داخل الصنف وحمايتها بدوال محددة.</p></div>
+          <div class="info-card"><h4>الوراثة (Inheritance)</h4><p>إنشاء صنف جديد يرث خصائص ودوال صنف موجود.</p></div>
+          <div class="info-card"><h4>تعدد الأشكال (Polymorphism)</h4><p>تنفيذ نفس الدالة بسلوك مختلف حسب نوع الكائن.</p></div>
+          <div class="info-card"><h4>التجريد (Abstraction)</h4><p>إظهار التفاصيل الضرورية فقط وإخفاء التعقيد الداخلي.</p></div>
+        </div>
+
+        <h2 id="quiz">7. أسئلة للمراجعة</h2>
+        <ol class="quiz-list">
+          <li>ما دور آلة Java الافتراضية (JVM)؟</li>
+          <li>ما الفرق بين <code>int</code> و<code>double</code>؟</li>
+          <li>اذكر اثنين من مبادئ البرمجة كائنية التوجه OOP.</li>
+        </ol>
+
+        <div class="read-more-box">
+          <h3>روابط للمزيد والتوسع</h3>
+          <div class="read-more-links">
+            <a href="https://ar.wikipedia.org/wiki/جافا_(لغة_برمجة)" target="_blank" rel="noopener">لغة Java — ويكيبيديا ↗</a>
+            <a href="https://dev.java/learn/" target="_blank" rel="noopener">الموقع الرسمي dev.java ↗</a>
+            <a href="https://www.w3schools.com/java/" target="_blank" rel="noopener">Java — W3Schools ↗</a>
+          </div>
+        </div>
+
+        <div class="lesson-nav">
+          <a href="JavaScript.html">← السابق: لغة JavaScript</a>
+          <a href="cpp.html">التالي: لغة C++ →</a>
+        </div>
+      </article>
+    </main>
+
+    <footer>
+      <div class="footer-brand">
+        <img src="../../images/log.png" alt="TECH LINK" />
+        <strong>TECH <em>LINK</em></strong>
+        <small>معرفة تقنية ... لمستقبل أفضل</small>
+      </div>
+      <div class="footer-links">
+        <a href="../about.html">من نحن</a>
+        <a href="../privacy.html">سياسة الخصوصية</a>
+        <a href="../terms.html">شروط الاستخدام</a>
+        <a href="../../index.html#categories">خريطة الموقع</a>
+      </div>
+      <div class="copyright">© 2026 TECH LINK - جميع الحقوق محفوظة</div>
+    </footer>
+
+    <button class="scroll-top-btn" id="scrollTopBtn" aria-label="العودة للأعلى">↑</button>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script src="../../js/nav.js"></script>
+    <script src="../../js/search-data.js"></script>
+    <script src="../../js/search.js"></script>
+    <script src="../../js/lessons.js"></script>
+  </body>
+</html>

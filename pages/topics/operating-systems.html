@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>أنظمة التشغيل و Linux | TECH LINK</title>
+    <link rel="stylesheet" href="../../css/base.css" />
+    <link rel="stylesheet" href="../../css/lessons.css" />
+    <link rel="stylesheet" href="../../css/sections/cybersecurity.css" />
+    <link rel="stylesheet" href="../../css/responsive.css" />
+  </head>
+  <body data-root="../../">
+    <div class="reading-progress" aria-hidden="true"></div>
+
+    <div class="top-strip">
+      <div class="top-badges">
+        <a class="top-badge-link" href="../cybersecurity.html">الأمن السيبراني</a>
+        <a class="top-badge-link" href="../networks.html">الشبكات</a>
+        <a class="top-badge-link" href="../programming.html">البرمجة</a>
+      </div>
+      <div class="top-links">
+        <span>Technology</span><b>•</b><span>Cybersecurity</span><b>•</b><span>Education</span>
+      </div>
+      <div class="top-note">معًا نحو عالم تقني أكثر أمانًا <span>♢</span></div>
+    </div>
+
+    <header class="main-header">
+      <a class="brand" href="../../index.html">
+        <img src="../../images/log.png" alt="شعار TECH LINK" />
+        <span><strong>TECH <em>LINK</em></strong><small>Your Gateway to the Technology World</small></span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="فتح القائمة" aria-expanded="false">☰</button>
+      <nav id="mainNav" aria-label="التنقل الرئيسي">
+        <a href="../../index.html">الرئيسية</a>
+        <a href="../news.html">الأخبار التقنية</a>
+        <a href="../cybersecurity.html">الأمن السيبراني</a>
+        <a href="../networks.html">الشبكات</a>
+        <a href="../programming.html">البرمجة</a>
+        <a href="../ai.html">الذكاء الاصطناعي</a>
+        <a href="../about.html">من نحن</a>
+      </nav>
+      <div class="search-wrap">
+        <form class="site-search" id="searchForm" role="search">
+          <input id="siteSearch" type="search" placeholder="ابحث عن درس أو موضوع..." aria-label="ابحث في الموقع" autocomplete="off" />
+          <button type="submit" aria-label="بحث">⌕</button>
+        </form>
+        <div class="search-results" id="searchResults" role="listbox"></div>
+      </div>
+    </header>
+
+    <section class="page-hero">
+      <div class="page-hero-inner">
+        <div class="breadcrumbs">
+          <a href="../../index.html">الرئيسية</a><span>/</span>
+          <a href="../cybersecurity.html">الأمن السيبراني</a><span>/</span>
+          <span>أنظمة التشغيل و Linux</span>
+        </div>
+        <h1>أنظمة التشغيل وأساسيات Linux</h1>
+        <p class="subtitle">Operating Systems &amp; Linux Essentials</p>
+        <p class="lead">
+          تعرف على دور نظام التشغيل في إدارة موارد الحاسوب، ومقارنة بين أشهر
+          الأنظمة، مع جدول أهم أوامر Linux للمبتدئين.
+        </p>
+        <div class="lesson-meta">
+          <span class="meta-pill">المستوى: مبتدئ</span>
+          <span class="meta-pill">وقت القراءة: 6 دقائق</span>
+        </div>
+      </div>
+    </section>
+
+    <main class="lesson-layout">
+      <aside class="lesson-sidebar">
+        <h3>محتويات الدرس</h3>
+        <ul class="toc-list">
+          <li><a href="#intro">1. ما هو نظام التشغيل؟</a></li>
+          <li><a href="#functions">2. أهم وظائفه</a></li>
+          <li><a href="#examples">3. أشهر أنظمة التشغيل</a></li>
+          <li><a href="#linux-cmds">4. أوامر Linux الأساسية</a></li>
+          <li><a href="#hardening">5. نصائح لتأمين النظام</a></li>
+          <li><a href="#quiz">6. أسئلة للمراجعة</a></li>
+        </ul>
+      </aside>
+
+      <article class="lesson-article">
+        <img class="lesson-hero-img" src="../../images/linux.jpg" alt="نظام Linux" />
+
+        <h2 id="intro">1. ما هو نظام التشغيل؟</h2>
+        <p>
+          <strong>نظام التشغيل (Operating System - OS)</strong> هو البرنامج
+          الأساسي الذي يعمل كحلقة وصل بين المستخدم ومكونات الحاسوب المادية
+          (Hardware)، ويدير تشغيل البرامج والتطبيقات والملفات.
+        </p>
+
+        <h2 id="functions">2. أهم وظائف نظام التشغيل</h2>
+        <ul>
+          <li>إدارة المعالج (CPU) وتنظيم تنفيذ العمليات.</li>
+          <li>إدارة الذاكرة (RAM) وتوزيعها بين البرامج.</li>
+          <li>إدارة نظام الملفات والمجلدات وصلاحيات الوصول.</li>
+          <li>التحكم في أجهزة الإدخال والإخراج (لوحة المفاتيح، الشاشة، الشبكة).</li>
+          <li>توفير واجهة رسومية (GUI) أو سطر أوامر (CLI) للتفاعل مع الجهاز.</li>
+        </ul>
+
+        <h2 id="examples">3. مقارنة بين أشهر أنظمة التشغيل</h2>
+        <div class="info-grid">
+          <div class="info-card"><h4>Windows</h4><p>من Microsoft، الأكثر انتشاراً للحواسيب الشخصية والألعاب وبرامج المكتب.</p></div>
+          <div class="info-card"><h4>Linux</h4><p>مفتوح المصدر، مثالي للخوادم والشبكات والأمن السيبراني (مثل Ubuntu وKali Linux).</p></div>
+          <div class="info-card"><h4>macOS</h4><p>من Apple، يتميز بالاستقرار والتكامل العالي مع أجهزة Mac.</p></div>
+          <div class="info-card"><h4>Android</h4><p>مبني على نواة Linux ومخصص للهواتف الذكية والأجهزة اللوحية.</p></div>
+        </div>
+
+        <h2 id="linux-cmds">4. أهم أوامر Linux للمبتدئين</h2>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr><th>الأمر</th><th>الوظيفة</th><th>مثال</th></tr>
+            </thead>
+            <tbody>
+              <tr><td><code>pwd</code></td><td>عرض مسار المجلد الحالي</td><td><code>pwd</code></td></tr>
+              <tr><td><code>ls -la</code></td><td>عرض الملفات مع الصلاحيات والملفات المخفية</td><td><code>ls -la</code></td></tr>
+              <tr><td><code>cd</code></td><td>التنقل بين المجلدات</td><td><code>cd Documents</code></td></tr>
+              <tr><td><code>mkdir</code></td><td>إنشاء مجلد جديد</td><td><code>mkdir projects</code></td></tr>
+              <tr><td><code>cat</code></td><td>عرض محتوى ملف نصي</td><td><code>cat notes.txt</code></td></tr>
+              <tr><td><code>chmod</code></td><td>تغيير صلاحيات ملف أو مجلد</td><td><code>chmod 755 script.sh</code></td></tr>
+              <tr><td><code>ip addr</code></td><td>عرض عناوين IP وواجهات الشبكة</td><td><code>ip addr</code></td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2 id="hardening">5. نصائح أساسية لتأمين أي نظام تشغيل</h2>
+        <ul>
+          <li>لا تعمل بحساب المدير (Admin / Root) طوال الوقت؛ استخدم حساباً قياسياً.</li>
+          <li>احذف البرامج والخدمات غير الضرورية.</li>
+          <li>فعّل جدار الحماية والتحديثات التلقائية.</li>
+        </ul>
+
+        <h2 id="quiz">6. أسئلة للمراجعة</h2>
+        <ol class="quiz-list">
+          <li>لماذا يُفضّل Linux في الخوادم والأمن السيبراني؟</li>
+          <li>ما الأمر الذي يعرض المسار الحالي في طرفية Linux؟</li>
+          <li>ما خطورة استخدام صلاحيات Root بشكل دائم؟</li>
+        </ol>
+
+        <div class="read-more-box">
+          <h3>روابط للمزيد والتوسع</h3>
+          <div class="read-more-links">
+            <a href="https://ar.wikipedia.org/wiki/نظام_تشغيل" target="_blank" rel="noopener">أنظمة التشغيل — ويكيبيديا ↗</a>
+            <a href="https://ar.wikipedia.org/wiki/لينكس" target="_blank" rel="noopener">نظام Linux — ويكيبيديا ↗</a>
+            <a href="https://ar.wikipedia.org/wiki/كالي_لينكس" target="_blank" rel="noopener">Kali Linux — ويكيبيديا ↗</a>
+          </div>
+        </div>
+
+        <div class="lesson-nav">
+          <a href="information-security.html">← السابق: أمن المعلومات</a>
+          <a href="../networks.html">التالي: قسم الشبكات →</a>
+        </div>
+      </article>
+    </main>
+
+    <footer>
+      <div class="footer-brand">
+        <img src="../../images/log.png" alt="TECH LINK" />
+        <strong>TECH <em>LINK</em></strong>
+        <small>معرفة تقنية ... لمستقبل أفضل</small>
+      </div>
+      <div class="footer-links">
+        <a href="../about.html">من نحن</a>
+        <a href="../privacy.html">سياسة الخصوصية</a>
+        <a href="../terms.html">شروط الاستخدام</a>
+        <a href="../../index.html#categories">خريطة الموقع</a>
+      </div>
+      <div class="copyright">© 2026 TECH LINK - جميع الحقوق محفوظة</div>
+    </footer>
+
+    <button class="scroll-top-btn" id="scrollTopBtn" aria-label="العودة للأعلى">↑</button>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script src="../../js/nav.js"></script>
+    <script src="../../js/search-data.js"></script>
+    <script src="../../js/search.js"></script>
+    <script src="../../js/lessons.js"></script>
+  </body>
+</html>

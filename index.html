@@ -1,0 +1,303 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="TECH LINK - منصة عربية شاملة للشروحات التقنية في الأمن السيبراني، الشبكات، البرمجة، أنظمة التشغيل والذكاء الاصطناعي."
+    />
+    <title>TECH LINK | عالم التكنولوجيا</title>
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/home.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+  <body data-root="">
+    <!-- شاشة البداية (تظهر مرة واحدة في الجلسة) -->
+    <div
+      class="splash-screen"
+      id="splashScreen"
+      aria-label="شاشة بداية TECH LINK"
+    >
+      <div class="splash-content">
+        <img src="tech_link1.png" alt="شعار TECH LINK" />
+        <h1>TECH LINK</h1>
+        <p>عالم التكنولوجيا بين يديك</p>
+        <span>مرحبًا بك في عالم التقنية</span>
+      </div>
+    </div>
+
+    <!-- الشريط العلوي -->
+    <div class="top-strip">
+      <div class="top-badges">
+        <a class="top-badge-link" href="pages/cybersecurity.html">الأمن السيبراني</a>
+        <a class="top-badge-link" href="pages/networks.html">الشبكات</a>
+        <a class="top-badge-link" href="pages/programming.html">البرمجة</a>
+      </div>
+      <div class="top-links">
+        <span>Technology</span><b>•</b><span>Cybersecurity</span><b>•</b
+        ><span>Education</span>
+      </div>
+      <div class="top-note">معًا نحو عالم تقني أكثر أمانًا <span>♢</span></div>
+    </div>
+
+    <!-- الهيدر الموحد -->
+    <header class="main-header">
+      <a class="brand" href="index.html">
+        <img src="images/log.png" alt="شعار TECH LINK" />
+        <span>
+          <strong>TECH <em>LINK</em></strong>
+          <small>Your Gateway to the Technology World</small>
+        </span>
+      </a>
+
+      <button
+        class="menu-toggle"
+        id="menuToggle"
+        aria-label="فتح القائمة"
+        aria-expanded="false"
+      >
+        ☰
+      </button>
+
+      <nav id="mainNav" aria-label="التنقل الرئيسي">
+        <a class="active" href="index.html">الرئيسية</a>
+        <a href="pages/news.html">الأخبار التقنية</a>
+        <a href="pages/cybersecurity.html">الأمن السيبراني</a>
+        <a href="pages/networks.html">الشبكات</a>
+        <a href="pages/programming.html">البرمجة</a>
+        <a href="pages/ai.html">الذكاء الاصطناعي</a>
+        <a href="pages/about.html">من نحن</a>
+      </nav>
+
+      <div class="search-wrap">
+        <form class="site-search" id="searchForm" role="search">
+          <input
+            id="siteSearch"
+            type="search"
+            placeholder="ابحث عن درس أو موضوع..."
+            aria-label="ابحث في الموقع"
+            autocomplete="off"
+          />
+          <button type="submit" aria-label="بحث">⌕</button>
+        </form>
+        <div class="search-results" id="searchResults" role="listbox"></div>
+      </div>
+    </header>
+
+    <main>
+      <!-- قسم البداية (Hero) -->
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">مرحبًا بك في منصتك التقنية</p>
+          <h1>TECH <span>LINK</span></h1>
+          <h2>بوابتك إلى عالم التكنولوجيا</h2>
+          <p class="hero-description">
+            منصة عربية تعليمية متكاملة تقدم لك شروحات مبسّطة ومعمّقة في الأمن
+            السيبراني، الشبكات، البرمجة، أنظمة التشغيل Linux والذكاء الاصطناعي،
+            مع أحدث الأخبار وروابط مصادر موثوقة للتوسع.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#courses">تصفح الدروس <span>▣</span></a>
+            <a class="button secondary" href="pages/news.html">أخبار التقنية <span>▤</span></a>
+            <a class="button outline" href="pages/ai.html">استكشف الذكاء الاصطناعي</a>
+          </div>
+        </div>
+        <div class="hero-art">
+          <div class="glow-orb"></div>
+          <div class="grid-lines"></div>
+          <img
+            src="images/hero-hacker.webp"
+            alt="هاكر يعمل على الأمن السيبراني"
+          />
+          <div class="hero-badge">
+            LEARN<br /><span>SECURE</span><br />INNOVATE
+          </div>
+        </div>
+      </section>
+
+      <!-- شريط الأقسام الستة -->
+      <section class="category-row" id="categories" aria-label="أقسام المنصة">
+        <a class="category-card" href="pages/news.html">
+          <span class="new-label">جديد</span>
+          <img src="images/tech_link_tech_news.jpg" alt="الأخبار التقنية" />
+          <span><b>الأخبار التقنية</b><small>كل جديد في عالم التقنية</small></span>
+        </a>
+        <a class="category-card" href="pages/cybersecurity.html">
+          <img src="images/tech_link_cybersecurity.jpg" alt="الأمن السيبراني" />
+          <span><b>الأمن السيبراني</b><small>احمِ نفسك وبياناتك</small></span>
+        </a>
+        <a class="category-card" href="pages/networks.html">
+          <img src="images/tech_link_networks.jpg" alt="الشبكات" />
+          <span><b>الشبكات</b><small>اتصل بالعالم</small></span>
+        </a>
+        <a class="category-card" href="pages/programming.html">
+          <img src="images/tech_link_programming.jpg" alt="البرمجة" />
+          <span><b>البرمجة</b><small>اكتب كودك باحتراف</small></span>
+        </a>
+        <a class="category-card" href="pages/topics/operating-systems.html">
+          <img src="images/linux.jpg" alt="لينكس وأنظمة التشغيل" />
+          <span><b>Linux والأنظمة</b><small>أوامر وشروحات</small></span>
+        </a>
+        <a class="category-card" href="pages/ai.html">
+          <img src="images/artificial-intelligence.jpg" alt="الذكاء الاصطناعي" />
+          <span><b>الذكاء الاصطناعي</b><small>مستقبل التقنية</small></span>
+        </a>
+      </section>
+
+      <!-- شبكة المحتوى الرئيسية -->
+      <section class="content-grid">
+        <aside class="panel courses-panel" id="courses">
+          <div class="panel-title">
+            <h2>دورات وشروحات مميزة</h2>
+            <span>🎓</span>
+          </div>
+          <a href="pages/topics/information-security.html">
+            أساسيات أمن المعلومات ومثلث CIA <i>▶</i>
+          </a>
+          <a href="pages/topics/operating-systems.html">
+            أنظمة التشغيل وأوامر Linux للمبتدئين <i>▶</i>
+          </a>
+          <a href="pages/networks/network-basics.html">
+            مقدمة شاملة في شبكات الحاسوب <i>▶</i>
+          </a>
+          <a href="pages/programming/cpp.html">
+            دورة البرمجة بلغة C++ <i>▶</i>
+          </a>
+          <a class="panel-more" href="pages/programming.html">
+            عرض جميع مسارات البرمجة ←
+          </a>
+        </aside>
+
+        <section class="featured">
+          <div class="featured-image">
+            <img src="images/tech_link_cybersecurity.jpg" alt="دورة الأمن السيبراني" />
+          </div>
+          <div class="featured-copy">
+            <p>مسار الأسبوع المميز</p>
+            <h2>الأمن السيبراني</h2>
+            <strong>درعك في العالم الرقمي</strong>
+            <a href="pages/cybersecurity.html">ابدأ التعلم الآن <span>←</span></a>
+          </div>
+        </section>
+
+        <aside class="panel news-panel" id="news">
+          <div class="panel-title">
+            <h2>أحدث الأخبار</h2>
+            <span>📣</span>
+          </div>
+          <a href="pages/news.html#windows-vuln">
+            <time>25 نوفمبر 2026</time>
+            <b>اكتشاف ثغرة أمنية جديدة في Windows</b>
+          </a>
+          <a href="pages/news.html#ai-updates">
+            <time>24 نوفمبر 2026</time>
+            <b>تطورات جديدة في الذكاء الاصطناعي</b>
+          </a>
+          <a href="pages/news.html#phishing-alert">
+            <time>23 نوفمبر 2026</time>
+            <b>تحذير من هجمات تصيد إلكتروني</b>
+          </a>
+          <a class="panel-more" href="pages/news.html">كل الأخبار ←</a>
+        </aside>
+      </section>
+
+      <!-- قسم أحدث المقالات التقنية -->
+      <section class="articles-section" id="articles">
+        <div class="section-heading">
+          <p>للتوسع والمعرفة</p>
+          <h2>أحدث المقالات والشروحات التقنية</h2>
+          <span>ابدأ بالشرح الداخلي الكامل أو انتقل إلى المصدر الخارجي للمزيد</span>
+        </div>
+
+        <div class="articles-grid">
+          <article class="article-card">
+            <img src="images/tech_link_cybersecurity.jpg" alt="مقدمة في الأمن السيبراني" />
+            <div>
+              <span class="article-tag">أمن سيبراني</span>
+              <h3>مقدمة في الأمن السيبراني</h3>
+              <p>
+                تعرف على مفهوم الأمن السيبراني وأهميته في حماية المعلومات
+                والأنظمة، ومثلث CIA وطرق الدفاع الأساسية.
+              </p>
+              <div class="card-actions">
+                <a class="primary-link" href="pages/topics/information-security.html">اقرأ الشرح الكامل</a>
+                <a
+                  class="more-link"
+                  href="https://ar.wikipedia.org/wiki/أمن_سيبراني"
+                  target="_blank"
+                  rel="noopener"
+                >المزيد ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="article-card">
+            <img src="images/artificial-intelligence.jpg" alt="مستقبل الذكاء الاصطناعي" />
+            <div>
+              <span class="article-tag">ذكاء اصطناعي</span>
+              <h3>مستقبل الذكاء الاصطناعي</h3>
+              <p>
+                اكتشف كيف يعمل الذكاء الاصطناعي وتعلم الآلة والنماذج اللغوية
+                الحديثة وكيف تغيّر مستقبل التعليم والعمل.
+              </p>
+              <div class="card-actions">
+                <a class="primary-link" href="pages/ai.html">اقرأ الشرح الكامل</a>
+                <a
+                  class="more-link"
+                  href="https://ar.wikipedia.org/wiki/ذكاء_اصطناعي"
+                  target="_blank"
+                  rel="noopener"
+                >المزيد ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="article-card">
+            <img src="images/linux.jpg" alt="نظام Linux وأنظمة التشغيل" />
+            <div>
+              <span class="article-tag">Linux وأنظمة التشغيل</span>
+              <h3>أنظمة التشغيل وأوامر Linux</h3>
+              <p>
+                تعرف على وظائف نظام التشغيل والفروق بين Windows وLinux وmacOS
+                مع أهم أوامر الطرفية للمبتدئين.
+              </p>
+              <div class="card-actions">
+                <a class="primary-link" href="pages/topics/operating-systems.html">اقرأ الشرح الكامل</a>
+                <a
+                  class="more-link"
+                  href="https://ar.wikipedia.org/wiki/كالي_لينكس"
+                  target="_blank"
+                  rel="noopener"
+                >المزيد ↗</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <!-- الفوتر الموحد -->
+    <footer>
+      <div class="footer-brand">
+        <img src="images/log.png" alt="TECH LINK" />
+        <strong>TECH <em>LINK</em></strong>
+        <small>معرفة تقنية ... لمستقبل أفضل</small>
+      </div>
+      <div class="footer-links">
+        <a href="pages/about.html">من نحن</a>
+        <a href="pages/privacy.html">سياسة الخصوصية</a>
+        <a href="pages/terms.html">شروط الاستخدام</a>
+        <a href="#categories">خريطة الموقع</a>
+      </div>
+      <div class="copyright">© 2026 TECH LINK - جميع الحقوق محفوظة</div>
+    </footer>
+
+    <button class="scroll-top-btn" id="scrollTopBtn" aria-label="العودة للأعلى">↑</button>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script src="js/nav.js"></script>
+    <script src="js/search-data.js"></script>
+    <script src="js/search.js"></script>
+    <script src="js/lessons.js"></script>
+  </body>
+</html>

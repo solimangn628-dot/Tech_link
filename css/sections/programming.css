@@ -1,0 +1,41 @@
+/* ==========================================================================
+   sections/programming.css — هوية وتنسيقات خاصة بقسم البرمجة
+   (HTML/CSS، JavaScript، Java، C++)
+   يرث هذا الملف من base.css و lessons.css ويغيّر اللون المميز للقسم فقط.
+   ========================================================================== */
+
+/* متغيرات الألوان والمقاسات الأساسية للمشروع */
+:root {
+  --section-accent: #38bdf8;
+}
+
+/* رأس الصفحات الداخلية والأقسام */
+.page-hero {
+  background: linear-gradient(135deg, #030914 0%, #0a2d5e 55%, #071b36 100%);
+}
+
+/* شارة تصنيف صغيرة أعلى البطاقة */
+.article-tag {
+  background: rgba(56, 189, 248, 0.16);
+  border-color: rgba(56, 189, 248, 0.45);
+  color: #7dd3fc;
+}
+
+/* تنسيق خاص بأمثلة JavaScript التفاعلية */
+.js-demo-box {
+  background: #041329;
+  border: 1px dashed var(--section-accent);
+  border-radius: 12px;
+  padding: 18px 20px;
+  margin: 18px 0 22px;
+  text-align: center;
+}
+
+/* مكان ظهور نتيجة تجربة JavaScript المباشرة */
+.js-demo-output {
+  margin-top: 12px;
+  font-size: 15px;
+  color: var(--accent);
+  font-weight: 700;
+  min-height: 26px;
+}

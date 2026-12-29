@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>عناوين IP | TECH LINK</title>
+    <link rel="stylesheet" href="../../css/base.css" />
+    <link rel="stylesheet" href="../../css/lessons.css" />
+    <link rel="stylesheet" href="../../css/sections/networks.css" />
+    <link rel="stylesheet" href="../../css/responsive.css" />
+  </head>
+  <body data-root="../../">
+    <div class="reading-progress" aria-hidden="true"></div>
+
+    <div class="top-strip">
+      <div class="top-badges">
+        <a class="top-badge-link" href="../cybersecurity.html">الأمن السيبراني</a>
+        <a class="top-badge-link" href="../networks.html">الشبكات</a>
+        <a class="top-badge-link" href="../programming.html">البرمجة</a>
+      </div>
+      <div class="top-links">
+        <span>Technology</span><b>•</b><span>Cybersecurity</span><b>•</b><span>Education</span>
+      </div>
+      <div class="top-note">معًا نحو عالم تقني أكثر أمانًا <span>♢</span></div>
+    </div>
+
+    <header class="main-header">
+      <a class="brand" href="../../index.html">
+        <img src="../../images/log.png" alt="شعار TECH LINK" />
+        <span><strong>TECH <em>LINK</em></strong><small>Your Gateway to the Technology World</small></span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="فتح القائمة" aria-expanded="false">☰</button>
+      <nav id="mainNav" aria-label="التنقل الرئيسي">
+        <a href="../../index.html">الرئيسية</a>
+        <a href="../news.html">الأخبار التقنية</a>
+        <a href="../cybersecurity.html">الأمن السيبراني</a>
+        <a class="active" href="../networks.html">الشبكات</a>
+        <a href="../programming.html">البرمجة</a>
+        <a href="../ai.html">الذكاء الاصطناعي</a>
+        <a href="../about.html">من نحن</a>
+      </nav>
+      <div class="search-wrap">
+        <form class="site-search" id="searchForm" role="search">
+          <input id="siteSearch" type="search" placeholder="ابحث عن درس أو موضوع..." aria-label="ابحث في الموقع" autocomplete="off" />
+          <button type="submit" aria-label="بحث">⌕</button>
+        </form>
+        <div class="search-results" id="searchResults" role="listbox"></div>
+      </div>
+    </header>
+
+    <section class="page-hero">
+      <div class="page-hero-inner">
+        <div class="breadcrumbs">
+          <a href="../../index.html">الرئيسية</a><span>/</span>
+          <a href="../networks.html">الشبكات</a><span>/</span>
+          <span>عناوين IP</span>
+        </div>
+        <h1>عناوين IP وتقسيم الشبكات</h1>
+        <p class="subtitle">افهم كيف تتعرف الأجهزة على بعضها داخل الشبكات</p>
+        <p class="lead">
+          دليل شامل لـ IPv4 وIPv6، النظام الثنائي، القناع الفرعي Subnet Mask،
+          البوابة الافتراضية، العناوين العامة والخاصة، وأوامر الفحص.
+        </p>
+        <div class="lesson-meta">
+          <span class="meta-pill">المستوى: مبتدئ → متوسط</span>
+          <span class="meta-pill">وقت القراءة: 10 دقائق</span>
+        </div>
+      </div>
+    </section>
+
+    <main class="lesson-layout">
+      <aside class="lesson-sidebar">
+        <h3>محتويات الدرس</h3>
+        <ul class="toc-list">
+          <li><a href="#intro">1. ما هو عنوان IP؟</a></li>
+          <li><a href="#versions">2. IPv4 و IPv6</a></li>
+          <li><a href="#binary">3. النظام الثنائي</a></li>
+          <li><a href="#subnet">4. القناع الفرعي والبوابة</a></li>
+          <li><a href="#public-private">5. العناوين العامة والخاصة</a></li>
+          <li><a href="#static-dynamic">6. الثابت والديناميكي</a></li>
+          <li><a href="#dhcp-dns">7. DHCP و DNS</a></li>
+          <li><a href="#commands">8. أوامر فحص الشبكة</a></li>
+          <li><a href="#quiz">9. أسئلة للمراجعة</a></li>
+        </ul>
+      </aside>
+
+      <article class="lesson-article">
+        <h2 id="intro">1. ما هو عنوان IP؟</h2>
+        <p>
+          <strong>IP (Internet Protocol)</strong> هو عنوان منطقي يُخصّص لواجهة
+          شبكة كل جهاز لتمييزه عن الأجهزة الأخرى وتوجيه البيانات إليه داخل
+          الشبكة المحلية أو عبر الإنترنت.
+        </p>
+        <pre dir="ltr"><code>192.168.1.10</code></pre>
+        <p>
+          يتكون عنوان IPv4 من 4 أجزاء (Octets) تفصل بينها نقاط، وقيمة كل جزء بين
+          <code>0</code> و<code>255</code>.
+        </p>
+
+        <h2 id="versions">2. الفرق بين IPv4 و IPv6</h2>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr><th>وجه المقارنة</th><th>IPv4</th><th>IPv6</th></tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>الطول</strong></td><td>32 بت</td><td>128 بت</td></tr>
+              <tr><td><strong>طريقة الكتابة</strong></td><td>4 أرقام عشرية بنقاط</td><td>مجموعات سداسية عشرية بنقطتين</td></tr>
+              <tr><td><strong>مثال</strong></td><td><code>192.168.1.100</code></td><td><code>2001:0db8:85a3::8a2e:0370:7334</code></td></tr>
+              <tr><td><strong>عدد العناوين</strong></td><td>نحو 4.3 مليار عنوان</td><td>عدد هائل جداً يكفي لعقود</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2 id="binary">3. النظام الثنائي وعناوين IPv4</h2>
+        <p>
+          يمثّل الحاسوب كل جزء (Octet) من عنوان IPv4 بـ 8 بت (أصفار وواحدات)،
+          بمجموع 32 بت للعنوان الكامل:
+        </p>
+        <pre dir="ltr"><code>192.168.1.10
+11000000.10101000.00000001.00001010</code></pre>
+
+        <h2 id="subnet">4. القناع الفرعي (Subnet Mask) والبوابة الافتراضية</h2>
+        <p>
+          يحدد القناع الفرعي جزء الشبكة (Network Address) وجزء الجهاز (Host Address)،
+          أما <strong>البوابة الافتراضية (Default Gateway)</strong> فهي عنوان
+          الموجّه الذي يرسل البيانات إلى شبكات أخرى:
+        </p>
+        <pre dir="ltr"><code>IP Address:      192.168.1.20
+Subnet Mask:     255.255.255.0   (/24)
+Default Gateway: 192.168.1.1</code></pre>
+        <div class="callout tip">
+          <strong>معنى /24:</strong>
+          <p>تشير إلى أن أول 24 بت مخصصة لجزء الشبكة، وتتبقى 8 بت لتمييز الأجهزة داخل الشبكة المحلية.</p>
+        </div>
+
+        <h2 id="public-private">5. العناوين العامة والخاصة (Public vs Private)</h2>
+        <p>
+          <strong>العناوين العامة</strong> يمكن توجيهها عبر الإنترنت، أما
+          <strong>العناوين الخاصة</strong> فتُستخدم داخل الشبكات المحلية فقط:
+        </p>
+        <pre dir="ltr"><code>10.0.0.0     - 10.255.255.255
+172.16.0.0   - 172.31.255.255
+192.168.0.0  - 192.168.255.255</code></pre>
+
+        <h2 id="static-dynamic">6. العنوان الثابت والديناميكي</h2>
+        <ul>
+          <li><strong>الثابت (Static IP):</strong> يُضبط يدوياً ولا يتغير — يُستخدم للخوادم والطابعات.</li>
+          <li><strong>الديناميكي (Dynamic IP):</strong> يُمنح تلقائياً للجهاز عبر بروتوكول DHCP.</li>
+        </ul>
+
+        <h2 id="dhcp-dns">7. بروتوكول DHCP ونظام DNS</h2>
+        <ul>
+          <li><strong>DHCP:</strong> يوزّع عنوان IP وقناع الشبكة والبوابة وDNS تلقائياً على الأجهزة.</li>
+          <li><strong>DNS:</strong> يحوّل أسماء النطاقات سهلة الحفظ مثل <code>www.example.com</code> إلى عناوين IP رقمية.</li>
+        </ul>
+
+        <h2 id="commands">8. أوامر فحص عنوان IP والاتصال</h2>
+        <h3>في Windows</h3>
+        <pre dir="ltr"><code>ipconfig
+ipconfig /all
+ping 8.8.8.8</code></pre>
+        <h3>في Linux</h3>
+        <pre dir="ltr"><code>ip addr
+ip route
+ping -c 4 8.8.8.8</code></pre>
+
+        <h2 id="quiz">9. أسئلة للمراجعة</h2>
+        <ol class="quiz-list">
+          <li>ما الفرق الرئيسي بين IPv4 وIPv6؟</li>
+          <li>ما وظيفة القناع الفرعي (Subnet Mask)؟</li>
+          <li>ما الفرق بين العنوان الخاص والعنوان العام؟</li>
+          <li>ما الأمر المستخدم لمعرفة عنوان IP في Windows وفي Linux؟</li>
+        </ol>
+
+        <div class="read-more-box">
+          <h3>روابط للمزيد والتوسع</h3>
+          <div class="read-more-links">
+            <a href="https://ar.wikipedia.org/wiki/عنوان_IP" target="_blank" rel="noopener">عناوين IP — ويكيبيديا ↗</a>
+            <a href="https://www.cloudflare.com/learning/dns/what-is-dns/" target="_blank" rel="noopener">كيف يعمل DNS — Cloudflare ↗</a>
+            <a href="https://ar.wikipedia.org/wiki/آي_بي_في_6" target="_blank" rel="noopener">IPv6 — ويكيبيديا ↗</a>
+          </div>
+        </div>
+
+        <div class="lesson-nav">
+          <a href="network-basics.html">← السابق: أساسيات الشبكات</a>
+          <a href="network-devices.html">التالي: أجهزة الشبكات →</a>
+        </div>
+      </article>
+    </main>
+
+    <footer>
+      <div class="footer-brand">
+        <img src="../../images/log.png" alt="TECH LINK" />
+        <strong>TECH <em>LINK</em></strong>
+        <small>معرفة تقنية ... لمستقبل أفضل</small>
+      </div>
+      <div class="footer-links">
+        <a href="../about.html">من نحن</a>
+        <a href="../privacy.html">سياسة الخصوصية</a>
+        <a href="../terms.html">شروط الاستخدام</a>
+        <a href="../../index.html#categories">خريطة الموقع</a>
+      </div>
+      <div class="copyright">© 2026 TECH LINK - جميع الحقوق محفوظة</div>
+    </footer>
+
+    <button class="scroll-top-btn" id="scrollTopBtn" aria-label="العودة للأعلى">↑</button>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script src="../../js/nav.js"></script>
+    <script src="../../js/search-data.js"></script>
+    <script src="../../js/search.js"></script>
+    <script src="../../js/lessons.js"></script>
+  </body>
+</html>

@@ -1,0 +1,60 @@
+/* ==========================================================================
+   sections/news.css — تنسيقات صفحة الأخبار التقنية الكاملة
+   ========================================================================== */
+
+/* متغيرات الألوان والمقاسات الأساسية للمشروع */
+:root {
+  --section-accent: #fbbf24;
+}
+
+/* قائمة بطاقات الأخبار الكاملة */
+.news-feed {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* بطاقة خبر كامل (صورة + تفاصيل + رابط المصدر) */
+.news-full-card {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 22px;
+  background: linear-gradient(155deg, #0b264a, #06152c);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+  scroll-margin-top: 100px;
+}
+
+.news-full-card img {
+  width: 100%;
+  height: 100%;
+  min-height: 220px;
+  object-fit: cover;
+}
+
+.news-full-body {
+  padding: 22px 22px 22px 26px;
+}
+
+.news-full-body .news-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+  font-size: 12px;
+  color: #8edfff;
+  margin-bottom: 8px;
+}
+
+.news-full-body h2 {
+  font-size: 23px;
+  color: #fff;
+  margin-bottom: 10px;
+}
+
+.news-full-body p {
+  color: #d6e4f6;
+  font-size: 15px;
+  margin-bottom: 10px;
+}

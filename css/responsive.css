@@ -1,0 +1,198 @@
+/* ==========================================================================
+   responsive.css — قواعد التجاوب مع الشاشات الصغيرة (التابلت والجوال)
+   مجمّعة في ملف واحد لسهولة الصيانة والشرح.
+   ========================================================================== */
+
+/* 1. الشاشات المتوسطة والتابلت (أقل من 1120px) */
+@media (max-width: 1120px) {
+/* الهيدر الثابت أعلى الشاشة عند التمرير */
+  .main-header {
+    gap: 12px;
+  }
+/* تنسيق كل رابط داخل قائمة الهيدر */
+  .main-header nav a {
+    font-size: 12px;
+    padding: 7px 8px;
+  }
+/* حاوية مربع البحث والقائمة المنسدلة للنتائج */
+  .search-wrap {
+    width: 180px;
+  }
+/* شريط بطاقات الأقسام الستة في الرئيسية */
+  .category-row {
+    grid-template-columns: repeat(3, 1fr);
+  }
+/* الشبكة الثلاثية: الدورات، المسار المميز، والأخبار */
+  .content-grid {
+    grid-template-columns: 1fr 1.5fr 1fr;
+  }
+/* تخطيط صفحة الدرس: فهرس جانبي + عمود المقال */
+  .lesson-layout {
+    grid-template-columns: 220px 1fr;
+    gap: 20px;
+  }
+}
+
+/* 2. التابلت العمودي (أقل من 900px) */
+@media (max-width: 900px) {
+/* تخطيط صفحة الدرس: فهرس جانبي + عمود المقال */
+  .lesson-layout {
+    grid-template-columns: 1fr;
+  }
+/* الصندوق الجانبي الثابت الذي يعرض فهرس الدرس */
+  .lesson-sidebar {
+    position: static;
+  }
+/* بطاقة خبر كامل (صورة + تفاصيل + رابط المصدر) */
+  .news-full-card {
+    grid-template-columns: 1fr;
+  }
+  .news-full-card img {
+    height: 220px;
+  }
+/* شبكة عرض البطاقات في 3 أعمدة */
+  .articles-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* 3. شاشات الجوال (أقل من 760px) */
+@media (max-width: 760px) {
+/* الشريط العلوي الصغير فوق الهيدر */
+  .top-strip {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 6px;
+    padding: 6px 3%;
+  }
+/* العبارة الترحيبية على يسار الشريط العلوي */
+  .top-note {
+    display: none;
+  }
+/* الهيدر الثابت أعلى الشاشة عند التمرير */
+  .main-header {
+    flex-wrap: wrap;
+    padding: 8px 4%;
+  }
+/* منطقة الشعار واسم المنصة TECH LINK */
+  .brand {
+    flex: 1;
+  }
+/* صورة الشعار الدائرية مع إطار وإضاءة زرقاء */
+  .brand img {
+    width: 48px;
+    height: 48px;
+  }
+/* اسم المنصة بخط عريض وواضح */
+  .brand strong {
+    font-size: 20px;
+  }
+/* الشعار اللفظي الصغير أسفل الاسم */
+  .brand small {
+    font-size: 8.5px;
+  }
+/* زر القائمة الجانبية (مخفي على الكمبيوتر ويظهر بالجوال) */
+  .menu-toggle {
+    display: inline-grid;
+    place-items: center;
+  }
+/* قائمة روابط التنقل الرئيسية */
+  .main-header nav {
+    display: none;
+    order: 4;
+    width: 100%;
+    flex-direction: column;
+    align-items: stretch;
+    background: #061426;
+    border-radius: 10px;
+    padding: 8px;
+  }
+  .main-header nav.open {
+    display: flex;
+  }
+/* حاوية مربع البحث والقائمة المنسدلة للنتائج */
+  .search-wrap {
+    order: 3;
+    width: 100%;
+  }
+/* القائمة المنسدلة التي تعرض نتائج البحث الفوري */
+  .search-results {
+    min-width: 100%;
+  }
+/* قسم الواجهة الترحيبية في الصفحة الرئيسية */
+  .hero {
+    display: block;
+    text-align: center;
+    padding: 34px 6%;
+  }
+/* العمود النصي داخل الواجهة الترحيبية */
+  .hero-copy {
+    width: 100%;
+  }
+  .hero h1 {
+    font-size: 40px;
+  }
+  .hero h2 {
+    font-size: 20px;
+  }
+/* مجموعة أزرار الواجهة الترحيبية */
+  .hero-actions {
+    justify-content: center;
+  }
+/* منطقة صورة الهيرو والتأثيرات البصرية */
+  .hero-art {
+    width: 100%;
+    height: 200px;
+    margin-top: 14px;
+  }
+  .hero-art img {
+    height: 200px;
+  }
+/* شارة الكلمات الثلاث فوق صورة الهيرو */
+  .hero-badge {
+    font-size: 13px;
+  }
+/* شريط بطاقات الأقسام الستة في الرئيسية */
+  .category-row {
+    grid-template-columns: repeat(2, 1fr);
+    padding: 14px 4%;
+    gap: 10px;
+  }
+/* كل بطاقة قسم مع صورة وتدرج داكن */
+  .category-card {
+    height: 118px;
+  }
+/* الشبكة الثلاثية: الدورات، المسار المميز، والأخبار */
+  .content-grid {
+    grid-template-columns: 1fr;
+    padding: 0 4% 20px;
+  }
+/* بطاقة المسار المميز في الوسط */
+  .featured {
+    order: -1;
+    min-height: 200px;
+  }
+  .featured-copy {
+    text-align: center;
+    padding: 20px;
+  }
+/* شبكة عرض البطاقات في 3 أعمدة */
+  .articles-grid {
+    grid-template-columns: 1fr;
+  }
+/* البطاقة الرئيسية التي تحتوي نص الشرح والجداول والكود */
+  .lesson-article {
+    padding: 22px 18px;
+  }
+/* تذييل الصفحة الموحد أسفل جميع الصفحات */
+  footer {
+    flex-direction: column;
+    text-align: center;
+  }
+/* روابط الفوتر السريعة (من نحن، الخصوصية، الشروط) */
+  .footer-links {
+    border: 0;
+    padding: 0;
+    justify-content: center;
+  }
+}

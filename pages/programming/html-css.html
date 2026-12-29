@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>تعلم HTML و CSS | TECH LINK</title>
+    <link rel="stylesheet" href="../../css/base.css" />
+    <link rel="stylesheet" href="../../css/lessons.css" />
+    <link rel="stylesheet" href="../../css/sections/programming.css" />
+    <link rel="stylesheet" href="../../css/responsive.css" />
+  </head>
+  <body data-root="../../">
+    <div class="reading-progress" aria-hidden="true"></div>
+
+    <div class="top-strip">
+      <div class="top-badges">
+        <a class="top-badge-link" href="../cybersecurity.html">الأمن السيبراني</a>
+        <a class="top-badge-link" href="../networks.html">الشبكات</a>
+        <a class="top-badge-link" href="../programming.html">البرمجة</a>
+      </div>
+      <div class="top-links">
+        <span>Technology</span><b>•</b><span>Cybersecurity</span><b>•</b><span>Education</span>
+      </div>
+      <div class="top-note">معًا نحو عالم تقني أكثر أمانًا <span>♢</span></div>
+    </div>
+
+    <header class="main-header">
+      <a class="brand" href="../../index.html">
+        <img src="../../images/log.png" alt="شعار TECH LINK" />
+        <span><strong>TECH <em>LINK</em></strong><small>Your Gateway to the Technology World</small></span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="فتح القائمة" aria-expanded="false">☰</button>
+      <nav id="mainNav" aria-label="التنقل الرئيسي">
+        <a href="../../index.html">الرئيسية</a>
+        <a href="../news.html">الأخبار التقنية</a>
+        <a href="../cybersecurity.html">الأمن السيبراني</a>
+        <a href="../networks.html">الشبكات</a>
+        <a class="active" href="../programming.html">البرمجة</a>
+        <a href="../ai.html">الذكاء الاصطناعي</a>
+        <a href="../about.html">من نحن</a>
+      </nav>
+      <div class="search-wrap">
+        <form class="site-search" id="searchForm" role="search">
+          <input id="siteSearch" type="search" placeholder="ابحث عن درس أو موضوع..." aria-label="ابحث في الموقع" autocomplete="off" />
+          <button type="submit" aria-label="بحث">⌕</button>
+        </form>
+        <div class="search-results" id="searchResults" role="listbox"></div>
+      </div>
+    </header>
+
+    <section class="page-hero">
+      <div class="page-hero-inner">
+        <div class="breadcrumbs">
+          <a href="../../index.html">الرئيسية</a><span>/</span>
+          <a href="../programming.html">البرمجة</a><span>/</span>
+          <span>HTML و CSS</span>
+        </div>
+        <h1>تعلم HTML و CSS</h1>
+        <p class="subtitle">أساس تصميم وبناء صفحات الويب الحديثة</p>
+        <p class="lead">
+          دليل عملي يشرح هيكل صفحات الويب باستخدام HTML، والتنسيق والألوان
+          والتجاوب باستخدام CSS، مع أمثلة جاهزة للتجربة.
+        </p>
+        <div class="lesson-meta">
+          <span class="meta-pill">المستوى: مبتدئ</span>
+          <span class="meta-pill">وقت القراءة: 6 دقائق</span>
+        </div>
+      </div>
+    </section>
+
+    <main class="lesson-layout">
+      <aside class="lesson-sidebar">
+        <h3>محتويات الدرس</h3>
+        <ul class="toc-list">
+          <li><a href="#html">1. ما هي HTML؟</a></li>
+          <li><a href="#tags">2. أهم وسوم HTML</a></li>
+          <li><a href="#css">3. ما هي CSS؟</a></li>
+          <li><a href="#example">4. مثال عملي متكامل</a></li>
+          <li><a href="#layout">5. التخطيط: Flexbox و Grid</a></li>
+          <li><a href="#diff">6. الفرق بين HTML و CSS</a></li>
+          <li><a href="#quiz">7. أسئلة للمراجعة</a></li>
+        </ul>
+      </aside>
+
+      <article class="lesson-article">
+        <h2 id="html">1. ما هي HTML؟</h2>
+        <p>
+          <strong>HTML (HyperText Markup Language)</strong> هي لغة الترميز الأساسية
+          التي تُستخدم لبناء هيكل صفحات الويب. تقوم بتحديد العناصر مثل العناوين،
+          الفقرات، الصور، الروابط، الجداول والنماذج.
+        </p>
+
+        <h2 id="tags">2. أهم وسوم HTML الأساسية</h2>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr><th>الوسم</th><th>الوظيفة</th></tr>
+            </thead>
+            <tbody>
+              <tr><td><code>&lt;h1&gt; ... &lt;h6&gt;</code></td><td>العناوين الرئيسية والفرعية.</td></tr>
+              <tr><td><code>&lt;p&gt;</code></td><td>الفقرات النصية.</td></tr>
+              <tr><td><code>&lt;a href="..."&gt;</code></td><td>الروابط التشعبية للانتقال بين الصفحات.</td></tr>
+              <tr><td><code>&lt;img src="..." alt="..."&gt;</code></td><td>إدراج الصور مع نص بديل.</td></tr>
+              <tr><td><code>&lt;ul&gt; / &lt;ol&gt; / &lt;li&gt;</code></td><td>القوائم النقطية والمرقمة.</td></tr>
+              <tr><td><code>&lt;header&gt;, &lt;main&gt;, &lt;footer&gt;</code></td><td>وسوم دلالية لتنظيم هيكل الصفحة.</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2 id="css">3. ما هي CSS؟</h2>
+        <p>
+          <strong>CSS (Cascading Style Sheets)</strong> هي لغة التنسيق المسؤولة عن
+          مظهر الصفحة: الألوان، الخطوط، المسافات، الحدود، الظلال، وتوزيع العناصر
+          لتظهر بشكل جميل على الكمبيوتر والجوال.
+        </p>
+
+        <h2 id="example">4. مثال عملي متكامل (HTML + CSS)</h2>
+        <p>احفظ الكود التالي في ملف باسم <code>index.html</code> وافتحه بالمتصفح:</p>
+        <pre dir="ltr"><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="ar" dir="rtl"&gt;
+&lt;head&gt;
+  &lt;meta charset="UTF-8"&gt;
+  &lt;title&gt;أول صفحة لي&lt;/title&gt;
+  &lt;style&gt;
+    body {
+      font-family: Tahoma, Arial, sans-serif;
+      background: #081426;
+      color: #ffffff;
+      text-align: center;
+      padding: 40px;
+    }
+    .card {
+      background: #0d2b53;
+      border: 1px solid #00a8ff;
+      border-radius: 12px;
+      padding: 20px;
+      max-width: 400px;
+      margin: auto;
+    }
+  &lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;div class="card"&gt;
+    &lt;h1&gt;مرحباً بك في TECH LINK&lt;/h1&gt;
+    &lt;p&gt;هذه أول صفحة ويب أصممها بنفسي!&lt;/p&gt;
+  &lt;/div&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+
+        <h2 id="layout">5. التخطيط الحديث: Flexbox و Grid</h2>
+        <div class="info-grid">
+          <div class="info-card">
+            <h4>Flexbox</h4>
+            <p>ممتاز لترتيب العناصر في صف واحد أو عمود واحد (مثل القوائم وأزرار الهيدر).</p>
+          </div>
+          <div class="info-card">
+            <h4>CSS Grid</h4>
+            <p>مثالي لتقسيم الصفحة أو عرض البطاقات في صفوف وأعمدة متعددة بمرونة عالية.</p>
+          </div>
+        </div>
+        <div class="callout tip">
+          <strong>تصميم متجاوب (Responsive Design):</strong>
+          <p>استخدم <code>@media (max-width: 760px)</code> لتعديل حجم الخطوط وعدد الأعمدة على شاشات الهواتف.</p>
+        </div>
+
+        <h2 id="diff">6. الفرق بين HTML و CSS و JavaScript</h2>
+        <ul>
+          <li><strong>HTML:</strong> الهيكل والمحتوى (مثل جدران وأساسات المنزل).</li>
+          <li><strong>CSS:</strong> التنسيق والجمال (مثل الدهان والأثاث والإضاءة).</li>
+          <li><strong>JavaScript:</strong> التفاعل والحركة (مثل الكهرباء والأبواب الذكية).</li>
+        </ul>
+
+        <h2 id="quiz">7. أسئلة للمراجعة</h2>
+        <ol class="quiz-list">
+          <li>ما وظيفة الخاصية <code>alt</code> داخل وسم الصورة؟</li>
+          <li>متى نستخدم Flexbox ومتى نستخدم CSS Grid؟</li>
+          <li>لماذا نكتب <code>dir="rtl"</code> في المواقع العربية؟</li>
+        </ol>
+
+        <div class="read-more-box">
+          <h3>روابط للمزيد والتوسع</h3>
+          <div class="read-more-links">
+            <a href="https://developer.mozilla.org/ar/docs/Web/HTML" target="_blank" rel="noopener">دليل HTML — MDN ↗</a>
+            <a href="https://developer.mozilla.org/ar/docs/Web/CSS" target="_blank" rel="noopener">دليل CSS — MDN ↗</a>
+            <a href="https://ar.wikipedia.org/wiki/لغة_توصيف_النص_الفائق" target="_blank" rel="noopener">HTML — ويكيبيديا ↗</a>
+          </div>
+        </div>
+
+        <div class="lesson-nav">
+          <a href="../programming.html">← العودة لقسم البرمجة</a>
+          <a href="JavaScript.html">التالي: لغة JavaScript →</a>
+        </div>
+      </article>
+    </main>
+
+    <footer>
+      <div class="footer-brand">
+        <img src="../../images/log.png" alt="TECH LINK" />
+        <strong>TECH <em>LINK</em></strong>
+        <small>معرفة تقنية ... لمستقبل أفضل</small>
+      </div>
+      <div class="footer-links">
+        <a href="../about.html">من نحن</a>
+        <a href="../privacy.html">سياسة الخصوصية</a>
+        <a href="../terms.html">شروط الاستخدام</a>
+        <a href="../../index.html#categories">خريطة الموقع</a>
+      </div>
+      <div class="copyright">© 2026 TECH LINK - جميع الحقوق محفوظة</div>
+    </footer>
+
+    <button class="scroll-top-btn" id="scrollTopBtn" aria-label="العودة للأعلى">↑</button>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script src="../../js/nav.js"></script>
+    <script src="../../js/search-data.js"></script>
+    <script src="../../js/search.js"></script>
+    <script src="../../js/lessons.js"></script>
+  </body>
+</html>

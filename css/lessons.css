@@ -1,0 +1,454 @@
+/* ==========================================================================
+   lessons.css — التنسيق المشترك لكل صفحات الدروس والمواضيع والأقسام
+   يحتوي على: شريط التقدم، رأس الصفحة الفرعية، مسار التنقل، الفهرس الجانبي،
+   المقال، البطاقات، الجداول، مربعات الكود، المصطلحات، وروابط المزيد.
+   ========================================================================== */
+
+/* 1. شريط تقدم القراءة أعلى الصفحة */
+.reading-progress {
+  position: fixed;
+  top: 0;
+  right: 0;
+  height: 3px;
+  width: 0%;
+  background: linear-gradient(90deg, var(--purple), var(--blue), var(--section-accent));
+  z-index: 100;
+  transition: width 0.08s linear;
+}
+
+/* 2. رأس الصفحة الفرعية ومسار التنقل (Breadcrumbs) */
+.page-hero {
+  padding: 40px 5% 34px;
+  background: linear-gradient(135deg, #030914 0%, #09244a 55%, #061426 100%);
+  border-bottom: 1px solid var(--section-accent);
+  position: relative;
+  overflow: hidden;
+}
+
+.page-hero-inner {
+  max-width: 1160px;
+  margin: 0 auto;
+}
+
+/* مسار التنقل (الرئيسية / القسم / الدرس) */
+.breadcrumbs {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: var(--muted);
+  margin-bottom: 14px;
+}
+
+.breadcrumbs a {
+  color: var(--section-accent);
+}
+
+.breadcrumbs a:hover {
+  color: var(--accent);
+}
+
+.page-hero h1 {
+  font-size: clamp(28px, 4vw, 42px);
+  color: #fff;
+  line-height: 1.25;
+}
+
+.page-hero .subtitle {
+  color: var(--section-accent);
+  font-size: 17px;
+  font-weight: 700;
+  margin-top: 4px;
+}
+
+.page-hero p.lead {
+  color: var(--text-soft);
+  max-width: 780px;
+  font-size: 15.5px;
+  margin-top: 10px;
+}
+
+/* صف الشارات التعريفية للدرس (المستوى، وقت القراءة) */
+.lesson-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 16px;
+}
+
+/* شارة معلومة صغيرة أسفل عنوان الدرس */
+.meta-pill {
+  font-size: 12px;
+  padding: 4px 12px;
+  border-radius: 999px;
+  background: rgba(8, 28, 56, 0.9);
+  border: 1px solid #1b5b9b;
+  color: #cce7ff;
+}
+
+/* 3. حاوية الأقسام وتخطيط الدرس (فهرس جانبي + مقال) */
+.page-section {
+  padding: 42px 5%;
+  max-width: 1220px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+/* تخطيط صفحة الدرس: فهرس جانبي + عمود المقال */
+.lesson-layout {
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  gap: 28px;
+  align-items: start;
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 36px 4% 56px;
+}
+
+/* الصندوق الجانبي الثابت الذي يعرض فهرس الدرس */
+.lesson-sidebar {
+  position: sticky;
+  top: 98px;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 18px;
+}
+
+.lesson-sidebar h3 {
+  font-size: 15px;
+  color: var(--section-accent);
+  margin-bottom: 12px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--border-soft);
+}
+
+/* قائمة روابط أقسام الدرس داخل الفهرس الجانبي */
+.toc-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.toc-list a {
+  display: block;
+  font-size: 13px;
+  color: var(--text-soft);
+  padding: 6px 10px;
+  border-radius: 7px;
+  border-right: 2px solid transparent;
+  transition: 0.15s;
+}
+
+.toc-list a:hover {
+  background: rgba(0, 168, 255, 0.12);
+  color: #fff;
+  border-right-color: var(--section-accent);
+}
+
+/* 4. محتوى المقال والدرس */
+.lesson-article {
+  background: rgba(7, 24, 48, 0.78);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 32px 34px;
+  box-shadow: var(--shadow);
+  min-width: 0;
+}
+
+.lesson-article h2 {
+  font-size: 24px;
+  color: var(--section-accent);
+  margin: 34px 0 12px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid rgba(41, 227, 255, 0.28);
+  scroll-margin-top: 98px;
+}
+
+.lesson-article h2:first-child {
+  margin-top: 0;
+}
+
+.lesson-article h3 {
+  font-size: 18.5px;
+  color: #8ee5ff;
+  margin: 22px 0 8px;
+}
+
+.lesson-article p {
+  color: #e4eefc;
+  margin-bottom: 12px;
+  font-size: 15.5px;
+}
+
+.lesson-article ul,
+.lesson-article ol {
+  margin: 10px 0 16px 0;
+  padding-right: 24px;
+  color: #e4eefc;
+}
+
+.lesson-article li {
+  margin-bottom: 7px;
+  font-size: 15px;
+}
+
+.lesson-article strong {
+  color: #fff;
+}
+
+/* الصورة الرئيسية في أعلى مقال الدرس */
+.lesson-hero-img {
+  width: 100%;
+  max-height: 310px;
+  object-fit: cover;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  margin-bottom: 22px;
+}
+
+/* 5. البطاقات المعلوماتية وصناديق الملاحظات */
+.info-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 14px;
+  margin: 16px 0 22px;
+}
+
+/* بطاقة معلومة صغيرة داخل الشرح */
+.info-card {
+  background: var(--panel-alt);
+  border: 1px solid #1b5b9b;
+  border-radius: 12px;
+  padding: 16px 18px;
+}
+
+.info-card h4 {
+  color: var(--section-accent);
+  font-size: 16px;
+  margin-bottom: 6px;
+}
+
+.info-card p {
+  font-size: 14px;
+  color: #d4e3f6;
+  margin-bottom: 0;
+}
+
+/* صندوق ملاحظة أو تنبيه مميز داخل الدرس */
+.callout {
+  border-right: 4px solid var(--section-accent);
+  background: rgba(0, 140, 255, 0.1);
+  border-radius: 10px;
+  padding: 15px 18px;
+  margin: 18px 0;
+}
+
+.callout.tip {
+  border-right-color: var(--success);
+  background: rgba(22, 199, 132, 0.1);
+}
+
+.callout.warning {
+  border-right-color: var(--accent);
+  background: rgba(255, 228, 0, 0.08);
+}
+
+.callout strong {
+  display: block;
+  color: #fff;
+  margin-bottom: 4px;
+  font-size: 15px;
+}
+
+.callout p {
+  margin-bottom: 0;
+  font-size: 14.5px;
+}
+
+/* 6. مربعات الكود وزر النسخ */
+.code-wrap {
+  position: relative;
+  margin: 14px 0 20px;
+}
+
+.lesson-article pre,
+.code-wrap pre {
+  background: #020813;
+  border: 1px solid #1b5b9b;
+  border-radius: 10px;
+  padding: 16px 18px;
+  overflow-x: auto;
+  direction: ltr;
+  text-align: left;
+  font-family: Consolas, "Courier New", monospace;
+  font-size: 14px;
+  line-height: 1.65;
+  color: #7ee8ff;
+}
+
+/* زر نسخ الكود الذي يضيفه ملف lessons.js تلقائياً */
+.copy-btn {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  background: #0b2b53;
+  border: 1px solid #1b5b9b;
+  color: #d9eeff;
+  font-family: "Cairo", sans-serif;
+  font-size: 11.5px;
+  padding: 3px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.copy-btn:hover {
+  background: #0d67b2;
+  color: #fff;
+}
+
+/* 7. جداول المقارنة وشرح الوسوم */
+.table-wrap {
+  overflow-x: auto;
+  margin: 16px 0 22px;
+  border-radius: 10px;
+  border: 1px solid #1b5b9b;
+}
+
+/* تنسيق جداول المقارنة وشرح الوسوم */
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #051428;
+  font-size: 14px;
+}
+
+.data-table th,
+.data-table td {
+  padding: 11px 14px;
+  text-align: right;
+  border-bottom: 1px solid rgba(27, 79, 125, 0.55);
+}
+
+.data-table th {
+  background: #0c2f5c;
+  color: var(--section-accent);
+  font-weight: 700;
+}
+
+.data-table tr:last-child td {
+  border-bottom: 0;
+}
+
+.data-table tr:hover td {
+  background: rgba(0, 168, 255, 0.08);
+}
+
+/* 8. المصطلحات وأسئلة المراجعة */
+.glossary-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 10px;
+  margin: 14px 0 20px;
+}
+
+/* بطاقة مصطلح تقني واحد */
+.glossary-item {
+  background: #05152b;
+  border: 1px solid #194b7d;
+  border-radius: 9px;
+  padding: 10px 14px;
+  font-size: 13.5px;
+}
+
+.glossary-item strong {
+  color: var(--section-accent);
+  direction: ltr;
+  display: inline-block;
+}
+
+/* صندوق أسئلة المراجعة في نهاية الدرس */
+.quiz-list {
+  background: #05152b;
+  border: 1px solid #1b5b9b;
+  border-radius: 12px;
+  padding: 18px 24px 18px 18px;
+  margin: 14px 0 20px;
+}
+
+.quiz-list li {
+  color: #e4eefc;
+  margin-bottom: 8px;
+}
+
+/* 9. صندوق روابط «للمزيد والتوسع» */
+.read-more-box {
+  margin-top: 28px;
+  padding: 20px 22px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #0d2b57, #15103d);
+  border: 1px solid #6c3be0;
+}
+
+.read-more-box h3 {
+  margin: 0 0 10px !important;
+  color: var(--accent) !important;
+  font-size: 17px !important;
+}
+
+/* صف أزرار الروابط الخارجية الموثوقة */
+.read-more-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.read-more-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 15px;
+  border-radius: 8px;
+  background: rgba(8, 28, 56, 0.9);
+  border: 1px solid #2a78c4;
+  color: #9eeaff;
+  font-size: 13.5px;
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+.read-more-links a:hover {
+  background: #0d67b2;
+  border-color: var(--section-accent);
+  color: #fff;
+}
+
+/* 10. أزرار التنقل بين الدرس السابق والتالي */
+.lesson-nav {
+  display: flex;
+  justify-content: space-between;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-top: 28px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border-soft);
+}
+
+.lesson-nav a {
+  padding: 9px 18px;
+  border-radius: 10px;
+  background: var(--panel-alt);
+  border: 1px solid var(--border);
+  color: #e6f2ff;
+  font-size: 13.5px;
+  font-weight: 700;
+  transition: 0.2s;
+}
+
+.lesson-nav a:hover {
+  border-color: var(--section-accent);
+  background: #0f4680;
+}

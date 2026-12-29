@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>أجهزة الشبكات | TECH LINK</title>
+    <link rel="stylesheet" href="../../css/base.css" />
+    <link rel="stylesheet" href="../../css/lessons.css" />
+    <link rel="stylesheet" href="../../css/sections/networks.css" />
+    <link rel="stylesheet" href="../../css/responsive.css" />
+  </head>
+  <body data-root="../../">
+    <div class="reading-progress" aria-hidden="true"></div>
+
+    <div class="top-strip">
+      <div class="top-badges">
+        <a class="top-badge-link" href="../cybersecurity.html">الأمن السيبراني</a>
+        <a class="top-badge-link" href="../networks.html">الشبكات</a>
+        <a class="top-badge-link" href="../programming.html">البرمجة</a>
+      </div>
+      <div class="top-links">
+        <span>Technology</span><b>•</b><span>Cybersecurity</span><b>•</b><span>Education</span>
+      </div>
+      <div class="top-note">معًا نحو عالم تقني أكثر أمانًا <span>♢</span></div>
+    </div>
+
+    <header class="main-header">
+      <a class="brand" href="../../index.html">
+        <img src="../../images/log.png" alt="شعار TECH LINK" />
+        <span><strong>TECH <em>LINK</em></strong><small>Your Gateway to the Technology World</small></span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="فتح القائمة" aria-expanded="false">☰</button>
+      <nav id="mainNav" aria-label="التنقل الرئيسي">
+        <a href="../../index.html">الرئيسية</a>
+        <a href="../news.html">الأخبار التقنية</a>
+        <a href="../cybersecurity.html">الأمن السيبراني</a>
+        <a class="active" href="../networks.html">الشبكات</a>
+        <a href="../programming.html">البرمجة</a>
+        <a href="../ai.html">الذكاء الاصطناعي</a>
+        <a href="../about.html">من نحن</a>
+      </nav>
+      <div class="search-wrap">
+        <form class="site-search" id="searchForm" role="search">
+          <input id="siteSearch" type="search" placeholder="ابحث عن درس أو موضوع..." aria-label="ابحث في الموقع" autocomplete="off" />
+          <button type="submit" aria-label="بحث">⌕</button>
+        </form>
+        <div class="search-results" id="searchResults" role="listbox"></div>
+      </div>
+    </header>
+
+    <section class="page-hero">
+      <div class="page-hero-inner">
+        <div class="breadcrumbs">
+          <a href="../../index.html">الرئيسية</a><span>/</span>
+          <a href="../networks.html">الشبكات</a><span>/</span>
+          <span>أجهزة الشبكات</span>
+        </div>
+        <h1>أجهزة الشبكات وكابلات الاتصال</h1>
+        <p class="subtitle">تعرف على المكونات التي تجعل الاتصال ممكناً</p>
+        <p class="lead">
+          شرح شامل لبطاقة الشبكة، الموزع Hub، المبدل Switch، الموجّه Router،
+          المودم، نقطة الوصول، جدار الحماية، الخوادم، وكابلات الشبكات.
+        </p>
+        <div class="lesson-meta">
+          <span class="meta-pill">المستوى: مبتدئ → متوسط</span>
+          <span class="meta-pill">وقت القراءة: 10 دقائق</span>
+        </div>
+      </div>
+    </section>
+
+    <main class="lesson-layout">
+      <aside class="lesson-sidebar">
+        <h3>محتويات الدرس</h3>
+        <ul class="toc-list">
+          <li><a href="#intro">1. مقدمة</a></li>
+          <li><a href="#devices">2. أهم أجهزة الشبكات</a></li>
+          <li><a href="#compare">3. مقارنة: Hub و Switch و Router</a></li>
+          <li><a href="#servers">4. أنواع الخوادم (Servers)</a></li>
+          <li><a href="#cables">5. كابلات الشبكات</a></li>
+          <li><a href="#home-example">6. مثال لشبكة منزلية</a></li>
+          <li><a href="#quiz">7. أسئلة للمراجعة</a></li>
+        </ul>
+      </aside>
+
+      <article class="lesson-article">
+        <h2 id="intro">1. مقدمة عن أجهزة الشبكات</h2>
+        <p>
+          تعتمد الشبكات الحديثة على أجهزة متخصصة تعمل معاً لربط الأجهزة، توجيه
+          البيانات، توفير الاتصال اللاسلكي، وتقوية الإشارة وحماية الشبكة من
+          الاتصالات غير المصرح بها.
+        </p>
+
+        <h2 id="devices">2. أهم أجهزة الشبكات ووظائفها</h2>
+        <div class="info-grid">
+          <div class="info-card"><h4>بطاقة الشبكة (NIC)</h4><p>تمكّن الجهاز من الاتصال سلكياً أو لاسلكياً وتمتلك عنوان MAC مادي.</p></div>
+          <div class="info-card"><h4>الموزع (Hub)</h4><p>يربط عدة أجهزة ويرسل البيانات إلى جميع المنافذ الأخرى دون تمييز.</p></div>
+          <div class="info-card"><h4>المبدل (Switch)</h4><p>يربط أجهزة الشبكة المحلية ويتعلم عناوين MAC لإرسال البيانات للمنفذ الصحيح.</p></div>
+          <div class="info-card"><h4>الموجّه (Router)</h4><p>يربط شبكات مختلفة ويوجه حزم البيانات اعتماداً على عناوين IP وجدول التوجيه.</p></div>
+          <div class="info-card"><h4>المودم (Modem)</h4><p>يحوّل الإشارات للاتصال بخدمة الإنترنت التي يوفرها مزود الخدمة (ISP).</p></div>
+          <div class="info-card"><h4>نقطة الوصول (Access Point)</h4><p>توفّر اتصال Wi-Fi للأجهزة المحمولة وتوسّع تغطية الشبكة اللاسلكية.</p></div>
+          <div class="info-card"><h4>مكرر الإشارة (Repeater)</h4><p>يعيد توليد الإشارة لتصل إلى مسافات أبعد وتقوية التغطية.</p></div>
+          <div class="info-card"><h4>جدار الحماية (Firewall)</h4><p>يراقب حركة البيانات الواردة والصادرة ويطبق قواعد الأمان والسماح أو المنع.</p></div>
+        </div>
+
+        <h2 id="compare">3. مقارنة مهمة: Hub vs Switch vs Router</h2>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr><th>الجهاز</th><th>نطاق العمل</th><th>طريقة التوجيه</th><th>الاستخدام الحالي</th></tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>Hub</strong></td><td>الشبكة المحلية (LAN)</td><td>يبث لجميع المنافذ</td><td>نادر (يسبب ازدحاماً)</td></tr>
+              <tr><td><strong>Switch</strong></td><td>الشبكة المحلية (LAN)</td><td>عناوين MAC</td><td>أساسي في كل الشبكات الحديثة</td></tr>
+              <tr><td><strong>Router</strong></td><td>بين الشبكات المختلفة</td><td>عناوين IP</td><td>أساسي لربط الشبكات بالإنترنت</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2 id="servers">4. أنواع الخوادم (Servers)</h2>
+        <ul>
+          <li><strong>Web Server:</strong> يستضيف مواقع وصفحات الويب ويقدمها للمتصفحات.</li>
+          <li><strong>File Server:</strong> مساحة مركزية لتخزين ومشاركة الملفات.</li>
+          <li><strong>Database Server:</strong> يدير قواعد البيانات ويستجيب لطلبات التطبيقات.</li>
+          <li><strong>Mail Server:</strong> يتولى إرسال واستقبال وتخزين البريد الإلكتروني.</li>
+        </ul>
+
+        <h2 id="cables">5. كابلات الشبكات</h2>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr><th>نوع الكابل</th><th>الوسيط</th><th>أهم المميزات</th></tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>Twisted Pair (Cat5e / Cat6 / Cat6a)</strong></td><td>أسلاك نحاسية مجدولة</td><td>الأكثر شيوعاً في شبكات Ethernet المحلية</td></tr>
+              <tr><td><strong>Coaxial Cable</strong></td><td>موصل داخلي وعازل</td><td>يُستخدم في بعض أنظمة الكابل والاتصالات</td></tr>
+              <tr><td><strong>Fiber Optic</strong></td><td>ألياف ضوئية (الضوء)</td><td>سرعات عالية جداً، مسافات طويلة، مقاومة للتداخل</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2 id="home-example">6. مثال توضيحي لشبكة منزلية متكاملة</h2>
+        <ol>
+          <li>تصل خدمة الإنترنت من مزود الخدمة إلى <strong>المودم</strong>.</li>
+          <li>يتصل المودم بـ <strong>الموجّه (Router)</strong> (أو يكونان في جهاز واحد).</li>
+          <li>يوفر الموجّه اتصال <strong>Wi-Fi</strong> للهواتف والحواسيب والتلفاز الذكي.</li>
+          <li>توزّع خدمة <strong>DHCP</strong> عناوين IP تلقائياً على الأجهزة.</li>
+          <li>تعمل قواعد <strong>جدار الحماية</strong> على حماية الاتصالات وتنظيمها.</li>
+        </ol>
+
+        <h2 id="quiz">7. أسئلة للمراجعة</h2>
+        <ol class="quiz-list">
+          <li>ما الفرق بين المودم (Modem) والموجّه (Router)؟</li>
+          <li>لماذا تفوّق Switch على Hub في الشبكات الحديثة؟</li>
+          <li>ما أهم ميزة لكابلات الألياف الضوئية (Fiber Optic)؟</li>
+        </ol>
+
+        <div class="read-more-box">
+          <h3>روابط للمزيد والتوسع</h3>
+          <div class="read-more-links">
+            <a href="https://ar.wikipedia.org/wiki/جهاز_شبكة" target="_blank" rel="noopener">أجهزة الشبكات — ويكيبيديا ↗</a>
+            <a href="https://ar.wikipedia.org/wiki/مبدل_شبكة" target="_blank" rel="noopener">المبدل Switch — ويكيبيديا ↗</a>
+            <a href="https://ar.wikipedia.org/wiki/موجه_(شبكة)" target="_blank" rel="noopener">الموجه Router — ويكيبيديا ↗</a>
+          </div>
+        </div>
+
+        <div class="lesson-nav">
+          <a href="ip-addresses.html">← السابق: عناوين IP</a>
+          <a href="../cybersecurity.html">التالي: قسم الأمن السيبراني →</a>
+        </div>
+      </article>
+    </main>
+
+    <footer>
+      <div class="footer-brand">
+        <img src="../../images/log.png" alt="TECH LINK" />
+        <strong>TECH <em>LINK</em></strong>
+        <small>معرفة تقنية ... لمستقبل أفضل</small>
+      </div>
+      <div class="footer-links">
+        <a href="../about.html">من نحن</a>
+        <a href="../privacy.html">سياسة الخصوصية</a>
+        <a href="../terms.html">شروط الاستخدام</a>
+        <a href="../../index.html#categories">خريطة الموقع</a>
+      </div>
+      <div class="copyright">© 2026 TECH LINK - جميع الحقوق محفوظة</div>
+    </footer>
+
+    <button class="scroll-top-btn" id="scrollTopBtn" aria-label="العودة للأعلى">↑</button>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script src="../../js/nav.js"></script>
+    <script src="../../js/search-data.js"></script>
+    <script src="../../js/search.js"></script>
+    <script src="../../js/lessons.js"></script>
+  </body>
+</html>

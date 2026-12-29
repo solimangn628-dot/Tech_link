@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>أمن المعلومات | TECH LINK</title>
+    <link rel="stylesheet" href="../../css/base.css" />
+    <link rel="stylesheet" href="../../css/lessons.css" />
+    <link rel="stylesheet" href="../../css/sections/cybersecurity.css" />
+    <link rel="stylesheet" href="../../css/responsive.css" />
+  </head>
+  <body data-root="../../">
+    <div class="reading-progress" aria-hidden="true"></div>
+
+    <div class="top-strip">
+      <div class="top-badges">
+        <a class="top-badge-link" href="../cybersecurity.html">الأمن السيبراني</a>
+        <a class="top-badge-link" href="../networks.html">الشبكات</a>
+        <a class="top-badge-link" href="../programming.html">البرمجة</a>
+      </div>
+      <div class="top-links">
+        <span>Technology</span><b>•</b><span>Cybersecurity</span><b>•</b><span>Education</span>
+      </div>
+      <div class="top-note">معًا نحو عالم تقني أكثر أمانًا <span>♢</span></div>
+    </div>
+
+    <header class="main-header">
+      <a class="brand" href="../../index.html">
+        <img src="../../images/log.png" alt="شعار TECH LINK" />
+        <span><strong>TECH <em>LINK</em></strong><small>Your Gateway to the Technology World</small></span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="فتح القائمة" aria-expanded="false">☰</button>
+      <nav id="mainNav" aria-label="التنقل الرئيسي">
+        <a href="../../index.html">الرئيسية</a>
+        <a href="../news.html">الأخبار التقنية</a>
+        <a class="active" href="../cybersecurity.html">الأمن السيبراني</a>
+        <a href="../networks.html">الشبكات</a>
+        <a href="../programming.html">البرمجة</a>
+        <a href="../ai.html">الذكاء الاصطناعي</a>
+        <a href="../about.html">من نحن</a>
+      </nav>
+      <div class="search-wrap">
+        <form class="site-search" id="searchForm" role="search">
+          <input id="siteSearch" type="search" placeholder="ابحث عن درس أو موضوع..." aria-label="ابحث في الموقع" autocomplete="off" />
+          <button type="submit" aria-label="بحث">⌕</button>
+        </form>
+        <div class="search-results" id="searchResults" role="listbox"></div>
+      </div>
+    </header>
+
+    <section class="page-hero">
+      <div class="page-hero-inner">
+        <div class="breadcrumbs">
+          <a href="../../index.html">الرئيسية</a><span>/</span>
+          <a href="../cybersecurity.html">الأمن السيبراني</a><span>/</span>
+          <span>أمن المعلومات</span>
+        </div>
+        <h1>أمن المعلومات (Information Security)</h1>
+        <p class="subtitle">السرية، السلامة، والتوافر — مثلث الحماية الرقمي</p>
+        <p class="lead">
+          تعلّم كيف تحمي البيانات والمعلومات بجميع أشكالها من الوصول أو التعديل أو
+          الضياع، والفرق بين أمن المعلومات والأمن السيبراني.
+        </p>
+        <div class="lesson-meta">
+          <span class="meta-pill">المستوى: مبتدئ</span>
+          <span class="meta-pill">وقت القراءة: 6 دقائق</span>
+        </div>
+      </div>
+    </section>
+
+    <main class="lesson-layout">
+      <aside class="lesson-sidebar">
+        <h3>محتويات الدرس</h3>
+        <ul class="toc-list">
+          <li><a href="#intro">1. ما هو أمن المعلومات؟</a></li>
+          <li><a href="#cia">2. مثلث الحماية (CIA Triad)</a></li>
+          <li><a href="#methods">3. وسائل حماية المعلومات</a></li>
+          <li><a href="#threats">4. أبرز التهديدات الشائعة</a></li>
+          <li><a href="#diff">5. الفرق بين أمن المعلومات والسيبراني</a></li>
+          <li><a href="#quiz">6. أسئلة للمراجعة</a></li>
+        </ul>
+      </aside>
+
+      <article class="lesson-article">
+        <img class="lesson-hero-img" src="../../images/tech_link_cybersecurity.jpg" alt="أمن المعلومات" />
+
+        <h2 id="intro">1. ما هو أمن المعلومات؟</h2>
+        <p>
+          <strong>أمن المعلومات (InfoSec)</strong> هو مجموعة السياسات والتقنيات
+          والإجراءات التي تهدف إلى حماية المعلومات — سواء كانت رقمية أو ورقية —
+          من الوصول أو التعديل أو الإفصاح أو الإتلاف غير المصرح به.
+        </p>
+
+        <h2 id="cia">2. أهداف أمن المعلومات (مثلث CIA Triad)</h2>
+        <div class="info-grid">
+          <div class="info-card">
+            <h4>1. السرية (Confidentiality)</h4>
+            <p>منع الأشخاص غير المصرح لهم من الاطلاع على المعلومات عبر التشفير والصلاحيات وكلمات المرور.</p>
+          </div>
+          <div class="info-card">
+            <h4>2. السلامة (Integrity)</h4>
+            <p>ضمان دقة المعلومات وعدم التلاعب بها أو تعديلها بدون تصريح (مثل استخدام التجزئة Hashing).</p>
+          </div>
+          <div class="info-card">
+            <h4>3. التوافر (Availability)</h4>
+            <p>ضمان وصول المستخدمين المصرح لهم إلى المعلومات والخدمات عند الحاجة دون انقطاع.</p>
+          </div>
+        </div>
+
+        <h2 id="methods">3. وسائل حماية المعلومات عملياً</h2>
+        <ol>
+          <li>استخدام كلمات مرور قوية وفريدة لكل حساب (ويُفضل استخدام مدير كلمات مرور).</li>
+          <li>تفعيل <strong>المصادقة متعددة العوامل (MFA / 2FA)</strong>.</li>
+          <li>تشفير الملفات الحساسة والاتصالات (مثل HTTPS وVPN).</li>
+          <li>تطبيق قاعدة <strong>النسخ الاحتياطي 3-2-1</strong> (3 نسخ، على وسيطين مختلفين، ونسخة واحدة خارج الموقع).</li>
+          <li>تحديث الأنظمة والبرامج باستمرار لإغلاق الثغرات المعروفة.</li>
+        </ol>
+
+        <h2 id="threats">4. أبرز التهديدات الشائعة</h2>
+        <ul>
+          <li><strong>التصيد الإلكتروني (Phishing):</strong> رسائل خادعة لسرقة بيانات الدخول.</li>
+          <li><strong>برامج الفدية (Ransomware):</strong> تشفير ملفات الضحية والمطالبة بفدية.</li>
+          <li><strong>الهندسة الاجتماعية:</strong> استغلال العامل البشري بدلاً من اختراق الأجهزة تقنياً.</li>
+          <li><strong>البرمجيات الخبيثة (Malware):</strong> فيروسات وتروجانات وبرامج تجسس.</li>
+        </ul>
+
+        <h2 id="diff">5. الفرق بين أمن المعلومات والأمن السيبراني</h2>
+        <p>
+          <strong>أمن المعلومات</strong> أوسع مفهوماً، إذ يشمل حماية المعلومات في
+          أي شكل (ملفات ورقية، أرشيف، بيانات رقمية). أما <strong>الأمن السيبراني</strong>
+          فيركز تحديداً على حماية الأنظمة والشبكات والأجهزة والبيانات في البيئة الرقمية.
+        </p>
+
+        <h2 id="quiz">6. أسئلة للمراجعة</h2>
+        <ol class="quiz-list">
+          <li>ما العناصر الثلاثة في مثلث CIA؟</li>
+          <li>أعطِ مثالاً عملياً على انتهاك «سلامة البيانات».</li>
+          <li>كيف تحمي المصادقة الثنائية (2FA) حسابك حتى لو تسرّبت كلمة المرور؟</li>
+        </ol>
+
+        <div class="read-more-box">
+          <h3>روابط للمزيد والتوسع</h3>
+          <div class="read-more-links">
+            <a href="https://ar.wikipedia.org/wiki/أمن_المعلومات" target="_blank" rel="noopener">أمن المعلومات — ويكيبيديا ↗</a>
+            <a href="https://ar.wikipedia.org/wiki/أمن_سيبراني" target="_blank" rel="noopener">الأمن السيبراني — ويكيبيديا ↗</a>
+            <a href="https://www.cloudflare.com/learning/security/what-is-the-cia-triad/" target="_blank" rel="noopener">CIA Triad — Cloudflare ↗</a>
+          </div>
+        </div>
+
+        <div class="lesson-nav">
+          <a href="network-security.html">← السابق: أمن الشبكات</a>
+          <a href="operating-systems.html">التالي: أنظمة التشغيل و Linux →</a>
+        </div>
+      </article>
+    </main>
+
+    <footer>
+      <div class="footer-brand">
+        <img src="../../images/log.png" alt="TECH LINK" />
+        <strong>TECH <em>LINK</em></strong>
+        <small>معرفة تقنية ... لمستقبل أفضل</small>
+      </div>
+      <div class="footer-links">
+        <a href="../about.html">من نحن</a>
+        <a href="../privacy.html">سياسة الخصوصية</a>
+        <a href="../terms.html">شروط الاستخدام</a>
+        <a href="../../index.html#categories">خريطة الموقع</a>
+      </div>
+      <div class="copyright">© 2026 TECH LINK - جميع الحقوق محفوظة</div>
+    </footer>
+
+    <button class="scroll-top-btn" id="scrollTopBtn" aria-label="العودة للأعلى">↑</button>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script src="../../js/nav.js"></script>
+    <script src="../../js/search-data.js"></script>
+    <script src="../../js/search.js"></script>
+    <script src="../../js/lessons.js"></script>
+  </body>
+</html>
